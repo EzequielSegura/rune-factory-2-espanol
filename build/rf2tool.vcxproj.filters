@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="E:\NesGameReco\RuneFactory2\RF2TranslationPack\kit\herramientas\rf2tool_src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\NesGameReco\RuneFactory2\RF2TranslationPack\kit\herramientas\rf2tool_src\util.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\NesGameReco\RuneFactory2\RF2TranslationPack\kit\herramientas\rf2tool_src\nds_rom.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\NesGameReco\RuneFactory2\RF2TranslationPack\kit\herramientas\rf2tool_src\blz.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\NesGameReco\RuneFactory2\RF2TranslationPack\kit\herramientas\rf2tool_src\arm9_image.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\NesGameReco\RuneFactory2\RF2TranslationPack\kit\herramientas\rf2tool_src\elf32.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\NesGameReco\RuneFactory2\RF2TranslationPack\kit\herramientas\rf2tool_src\patcher.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\NesGameReco\RuneFactory2\RF2TranslationPack\kit\herramientas\rf2tool_src\names.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="E:\NesGameReco\RuneFactory2\RF2TranslationPack\kit\herramientas\rf2tool_src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{05DD43F7-0BAF-3876-A657-6F4BD9E03A8F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
