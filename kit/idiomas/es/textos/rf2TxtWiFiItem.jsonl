@@ -1,0 +1,63 @@
+{"i": 0, "es": "-"}
+{"i": 1, "es": "Intercambio"}
+{"i": 2, "es": "Lista de amigos"}
+{"i": 3, "es": " Granja"}
+{"i": 4, "es": "Tu código de amigo"}
+{"i": 5, "es": "Amigo 1"}
+{"i": 6, "es": "Amigo 2"}
+{"i": 7, "es": "Amigo 3"}
+{"i": 8, "es": "Amigo 4"}
+{"i": 9, "es": "Amigo 5"}
+{"i": 10, "es": "Amigo 6"}
+{"i": 11, "es": "Amigo 7"}
+{"i": 12, "es": "Amigo 8"}
+{"i": 13, "es": "Amigo 9"}
+{"i": 14, "es": "Amigo 10"}
+{"i": 15, "es": "Amigo 11"}
+{"i": 16, "es": "Amigo 12"}
+{"i": 17, "es": "Amigo 13"}
+{"i": 18, "es": "Amigo 14"}
+{"i": 19, "es": "Amigo 15"}
+{"i": 20, "es": "Amigo 16"}
+{"i": 21, "es": "Amigo 17"}
+{"i": 22, "es": "Amigo 18"}
+{"i": 23, "es": "Amigo 19"}
+{"i": 24, "es": "Amigo 20"}
+{"i": 25, "es": "Código de amigo 1"}
+{"i": 26, "es": "Código de amigo 2"}
+{"i": 27, "es": "Código de amigo 3"}
+{"i": 28, "es": "Código de amigo 4"}
+{"i": 29, "es": "Código de amigo 5"}
+{"i": 30, "es": "Código de amigo 6"}
+{"i": 31, "es": "Código de amigo 7"}
+{"i": 32, "es": "Código de amigo 8"}
+{"i": 33, "es": "Código de amigo 9"}
+{"i": 34, "es": "Código de amigo 10"}
+{"i": 35, "es": "Código de amigo 11"}
+{"i": 36, "es": "Código de amigo 12"}
+{"i": 37, "es": "Código de amigo 13"}
+{"i": 38, "es": "Código de amigo 14"}
+{"i": 39, "es": "Código de amigo 15"}
+{"i": 40, "es": "Código de amigo 16"}
+{"i": 41, "es": "Código de amigo 17"}
+{"i": 42, "es": "Código de amigo 18"}
+{"i": 43, "es": "Código de amigo 19"}
+{"i": 44, "es": "Código de amigo 20"}
+{"i": 45, "es": "El código de amigo %04d-%04d-%04d\nse añadirá a tu lista de amigos.\n¿Continuar?"}
+{"i": 46, "es": "¿Intercambiar objetos con %s\nde %s?"}
+{"i": 47, "es": "%s de %s\nse eliminará de tu\nlista de amigos.\n¿Continuar?"}
+{"i": 48, "es": "Esperando a otro jugador."}
+{"i": 49, "es": "¿Intercambiar objetos con %s\nde %s %s?"}
+{"i": 50, "es": "Esperando que el otro jugador\nacepte la conexión."}
+{"i": 51, "es": "Se rechazó la conexión."}
+{"i": 52, "es": "El otro jugador canceló\nel intercambio."}
+{"i": 53, "es": "No se pudo conectar."}
+{"i": 54, "es": "¿Aceptas este intercambio?"}
+{"i": 56, "es": "Esperando la confirmación\ndel otro jugador.\nEspera."}
+{"i": 57, "es": "Guardando.\nNo apagues la consola ni extraigas\nla tarjeta de juego DS."}
+{"i": 58, "es": "Error al guardar los datos.\nApaga la consola, extrae la tarjeta de\njuego DS y vuelve a insertarla."}
+{"i": 59, "es": "Procesando.\nEspera."}
+{"i": 62, "es": "¡Tu objeto ha mejorado!"}
+{"i": 63, "es": "Recibiste\n%s\ny\n%dG."}
+{"i": 64, "es": "Recibiste\n%s."}
+{"i": 65, "es": "Recibiste\n%dG."}

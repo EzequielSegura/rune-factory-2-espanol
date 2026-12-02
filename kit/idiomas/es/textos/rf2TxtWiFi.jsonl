@@ -1,0 +1,54 @@
+{"i": 0, "es": "-"}
+{"i": 1, "es": "Los datos de usuario de la Conexión Wi-Fi\nde Nintendo pueden haberse borrado.\nRevisa la configuración de conexión.\nAyuda: support.nintendo.com."}
+{"i": 2, "es": "¿Conectar a la Conexión Wi-Fi de\nNintendo?"}
+{"i": 3, "es": "La Conexión Wi-Fi de Nintendo trata la\ntarjeta de juego y la Nintendo DS como\nun conjunto. ¿Guardar los datos de usuario\nWi-Fi de esta consola Nintendo DS en\nesta tarjeta y conectar a la Conexión\nWi-Fi de Nintendo?"}
+{"i": 4, "es": "Se guardaron en la tarjeta de juego los\ndatos de usuario de la Conexión Wi-Fi de\nNintendo de esta Nintendo DS.\nDe ahora en adelante, usa esta Nintendo DS\npara conectar a la Conexión Wi-Fi de Nintendo."}
+{"i": 5, "es": "No se puede conectar a la Conexión Wi-Fi\nde Nintendo porque los datos de usuario\nde la Nintendo DS y de la tarjeta de\njuego no coinciden."}
+{"i": 6, "es": "¿Actualizar los datos de usuario de la\nConexión Wi-Fi de Nintendo guardados en\nla tarjeta de juego? Al actualizarlos,\nperderás todos los datos usados para\nconectar a la Conexión Wi-Fi de Nintendo."}
+{"i": 7, "es": "¿Aún quieres actualizar?"}
+{"i": 8, "es": "Conectando a la Conexión Wi-Fi de\nNintendo...\nEspera un momento..."}
+{"i": 9, "es": "No puedes acceder a la Conexión Wi-Fi\nde Nintendo con este nombre de usuario.\nCambia tu nombre de usuario e\ninténtalo de nuevo."}
+{"i": 10, "es": "¿Desconectar de la Conexión Wi-Fi de\nNintendo?"}
+{"i": 11, "es": "Desconectando de la Conexión Wi-Fi de\nNintendo."}
+{"i": 12, "es": "Te has desconectado de la Conexión\nWi-Fi de Nintendo."}
+{"i": 13, "es": "No se pudo conectar a la Conexión Wi-Fi\nde Nintendo. Para obtener ayuda, consulta\nel manual de instrucciones o visita\nsupport.nintendo.com.\n[Código de error: %05d]"}
+{"i": 14, "es": "La Conexión Wi-Fi de Nintendo tiene mucho\ntráfico o el servicio está caído. Inténtalo\nmás tarde. Ayuda: support.nintendo.com.\n[Código de error: %05d]"}
+{"i": 15, "es": "Este ID de la Conexión Wi-Fi de Nintendo\nse eliminó por llevar mucho tiempo\ninactivo. Para obtener ayuda, visita\nsupport.nintendo.com.\n[Código de error: %05d]"}
+{"i": 16, "es": "El servicio de la Conexión Wi-Fi de\nNintendo para este software ha\nfinalizado. Visita support.nintendo.com\npara ver los programas compatibles.\n[Código de error: %05d]"}
+{"i": 17, "es": "El punto de acceso está ocupado. No\npuedes conectar. Inténtalo más tarde.\nAyuda: support.nintendo.com.\n[Código de error: %05d]"}
+{"i": 18, "es": "No hay puntos de acceso al alcance.\nInténtalo más cerca de uno.\nAyuda: support.nintendo.com.\n[Código de error: %05d]"}
+{"i": 19, "es": "No hay puntos de acceso compatibles al\nalcance. Revisa la configuración e\ninténtalo de nuevo.\nAyuda: support.nintendo.com.\n[Código de error: %05d]"}
+{"i": 20, "es": "No se pudo conectar al Conector USB\nWi-Fi de Nintendo. Confirma la\nconfiguración en los ajustes de la\nConexión Wi-Fi de Nintendo. Para obtener\nayuda, visita support.nintendo.com.\n[Código de error: %05d]"}
+{"i": 21, "es": "No se pudo conectar a la Conexión Wi-Fi de\nNintendo. Revisa la configuración de\nconexión y del punto de acceso.\nAyuda: support.nintendo.com.\n[Código de error: %05d]"}
+{"i": 22, "es": "No hay respuesta. El jugador no está\nconectado a la Conexión Wi-Fi de\nNintendo o te ha eliminado de su\nlista de amigos.\n[Código de error: %05d]"}
+{"i": 23, "es": "Error de comunicación. Te has\ndesconectado de la Conexión Wi-Fi de\nNintendo. Para obtener ayuda, visita\nsupport.nintendo.com.\n[Código de error: %05d]"}
+{"i": 24, "es": "Error de comunicación. Para obtener\nayuda, visita support.nintendo.com.\n[Código de error: %05d]"}
+{"i": 25, "es": "Error en la descarga. Para obtener\nayuda, visita support.nintendo.com.\n[Código de error: %05d]"}
+{"i": 26, "es": "Ya has registrado a este amigo."}
+{"i": 27, "es": "Código erróneo."}
+{"i": 28, "es": "Este es tu código de amigo."}
+{"i": 29, "es": "Ya no queda espacio en tu\nlista de amigos."}
+{"i": 30, "es": "(Temp) Buscando palabras prohibidas..."}
+{"i": 31, "es": "Guardando...\nNo apagues la consola ni extraigas\nla tarjeta de juego DS."}
+{"i": 32, "es": "El ID Wi-Fi está dañado y se volverá a\nregistrar. Esto cambiará tu código de\namigo. Tu lista de amigos se guardará,\npero tus amigos deberán registrar tu\nnuevo código de amigo antes de que\npuedas conectarte con ellos."}
+{"i": 33, "es": "Espera..."}
+{"i": 34, "es": "Esperando a otro jugador.\nEspera."}
+{"i": 35, "es": "El otro jugador se ha ido."}
+{"i": 36, "es": "Error de comunicación."}
+{"i": 37, "es": "Se produjo un error grave.\nApaga la consola."}
+{"i": 39, "es": "No hay respuesta. El jugador no está\nconectado a la Conexión Wi-Fi de\nNintendo o te ha eliminado de su\nlista de amigos."}
+{"i": 40, "es": "Se rechazó la conexión."}
+{"i": 41, "es": "Hay demasiadas personas conectadas."}
+{"i": 42, "es": "?"}
+{"i": 43, "es": "Esperando el permiso de conexión del\nservidor."}
+{"i": 44, "es": "Guardando.\nNo apagues la consola ni extraigas\nla tarjeta de juego DS."}
+{"i": 46, "es": "Error al cargar los datos.\nApaga la consola, extrae la tarjeta de\njuego DS y vuelve a insertarla."}
+{"i": 47, "es": "Error al guardar los datos.\nApaga la consola, extrae la tarjeta de\njuego DS y vuelve a insertarla."}
+{"i": 48, "es": "No se pudo conectar."}
+{"i": 59, "es": "¿Activar la comunic. inalámbrica DS?"}
+{"i": 60, "es": "¿Finalizar comunic. inalámbrica?"}
+{"i": 61, "es": "Procesando...\nEspera."}
+{"i": 62, "es": "Se agotó el tiempo de conexión.\nPuede que se haya perdido la conexión."}
+{"i": 63, "es": "La sala se cerró antes de conectar."}
+{"i": 64, "es": "Error del sistema."}
+{"i": 65, "es": "¿Salir y volver a la pantalla anterior?"}

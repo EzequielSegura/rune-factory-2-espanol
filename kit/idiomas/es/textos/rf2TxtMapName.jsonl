@@ -1,0 +1,193 @@
+{"i": 0, "es": "Granja - Frente a la casa"}
+{"i": 1, "es": "Alvarna - Extremo Oeste"}
+{"i": 2, "es": "Parque De Sainte-Coquille"}
+{"i": 3, "es": "Alvarna - Extremo Este"}
+{"i": 4, "es": "Alvarna - Puerto"}
+{"i": 5, "es": "Alvarna - Senda Estrella Fugaz"}
+{"i": 6, "es": "Alvarna - Plaza Norte"}
+{"i": 7, "es": "Alvarna - Estanque"}
+{"i": 8, "es": "Plaza de los Cerezos"}
+{"i": 9, "es": "Academia de Alvarna"}
+{"i": 10, "es": "Casa del Alcalde 1P"}
+{"i": 11, "es": "Casa del Alcalde 2P"}
+{"i": 12, "es": "Capilla de Alvarna 1P"}
+{"i": 14, "es": "Posada del Águila 1P"}
+{"i": 15, "es": "Posada del Águila 2P"}
+{"i": 16, "es": "Mansión De Sainte-Coquille 1P"}
+{"i": 17, "es": "Mansión De Sainte-Coquille 2P"}
+{"i": 18, "es": "Comedor De Sainte-Coquille"}
+{"i": 19, "es": "Clínica de Alvarna 1P"}
+{"i": 20, "es": "Clínica de Alvarna 2P"}
+{"i": 21, "es": "Tienda Calabaza 1P"}
+{"i": 22, "es": "Tienda Calabaza 2P"}
+{"i": 23, "es": "Baños Sabiduría 1P"}
+{"i": 24, "es": "Baños Sabiduría 2P"}
+{"i": 25, "es": "Herrería Filo Mayor 1P"}
+{"i": 26, "es": "Herrería Filo Mayor 2P"}
+{"i": 27, "es": "Casa de la Granja 1P"}
+{"i": 28, "es": "Casa de la Granja 2P"}
+{"i": 29, "es": "Granero"}
+{"i": 30, "es": "Granero S1"}
+{"i": 31, "es": "Granero S2"}
+{"i": 32, "es": "Granero S3"}
+{"i": 33, "es": "Granero S4"}
+{"i": 34, "es": "Granero S5"}
+{"i": 35, "es": "Granero S6"}
+{"i": 36, "es": "Granero S7"}
+{"i": 37, "es": "Granero S8"}
+{"i": 38, "es": "Granero S9"}
+{"i": 39, "es": "Granero S10"}
+{"i": 40, "es": "Granero S11"}
+{"i": 41, "es": "Granero S12"}
+{"i": 42, "es": "Granero S13"}
+{"i": 43, "es": "Granero S14"}
+{"i": 44, "es": "Granero S15"}
+{"i": 45, "es": "Granero S16"}
+{"i": 46, "es": "Granero S17"}
+{"i": 47, "es": "Granero S18"}
+{"i": 48, "es": "Granero S19"}
+{"i": 49, "es": "Granero S20"}
+{"i": 50, "es": "Granero S21"}
+{"i": 51, "es": "Granero S22"}
+{"i": 52, "es": "Granero S23"}
+{"i": 53, "es": "Granero S24"}
+{"i": 54, "es": "Granero S25"}
+{"i": 55, "es": "Granero S26"}
+{"i": 56, "es": "Granero S27"}
+{"i": 57, "es": "Granero S28"}
+{"i": 58, "es": "Alvarna Academia - Aula"}
+{"i": 59, "es": "Alvarna Academia - Taller"}
+{"i": 60, "es": "Alvarna Academia - Biblioteca"}
+{"i": 61, "es": "Academia de Alvarna - Dojo"}
+{"i": 62, "es": "Entrada Bosque Trieste"}
+{"i": 63, "es": "Bosque Trieste - Paso Ventoso"}
+{"i": 64, "es": "Bosque Trieste - Claro Primaveral"}
+{"i": 65, "es": "Bosque Trieste - Camino Herboso"}
+{"i": 66, "es": "Bosque Trieste - Gran Árbol"}
+{"i": 67, "es": "Bosque Trieste - Zona de Setas"}
+{"i": 68, "es": "Bosque Trieste - Arroyo"}
+{"i": 69, "es": "Bosque Trieste - Ruinas"}
+{"i": 70, "es": "Bosque Trieste - Jardín Verde"}
+{"i": 71, "es": "Bosque Trieste - Aguas Reflejantes"}
+{"i": 72, "es": "Bosque Trieste - Paraíso Boscoso"}
+{"i": 73, "es": "Bosque Trieste - Rincón Soleado"}
+{"i": 74, "es": "Bosque Trieste - Cascada Égida"}
+{"i": 75, "es": "Isla Blessia - Puerto Isla Estío"}
+{"i": 76, "es": "Isla Blessia - Playa Sur"}
+{"i": 77, "es": "Isla Blessia - Playa Sureste"}
+{"i": 78, "es": "Isla Blessia - Camino Arenoso"}
+{"i": 79, "es": "Isla Blessia - Maleza Densa"}
+{"i": 80, "es": "Isla Blessia - Playa Suroeste"}
+{"i": 81, "es": "Isla Blessia - Playa Oeste"}
+{"i": 82, "es": "Isla Blessia - Cima del Acantilado"}
+{"i": 83, "es": "Isla Blessia - Cueva Silente"}
+{"i": 84, "es": "Isla Blessia - Santuario en Ruinas"}
+{"i": 85, "es": "Isla Blessia - Centro"}
+{"i": 86, "es": "Isla Blessia - Playa Norte"}
+{"i": 87, "es": "Isla Blessia - Altar/Barco Viejo"}
+{"i": 88, "es": "Isla Blessia - Cubierta Barco Viejo"}
+{"i": 89, "es": "Valle Messhina - Valle Otoñal"}
+{"i": 90, "es": "Valle Messhina - Ribera"}
+{"i": 91, "es": "Valle Messhina - A la Montaña"}
+{"i": 92, "es": "Valle Messhina - Jardín Sereno"}
+{"i": 93, "es": "Valle Messhina - Roca Gigante"}
+{"i": 94, "es": "Valle Messhina - Puente al Santuario"}
+{"i": 95, "es": "Valle Messhina - ???"}
+{"i": 96, "es": "Valle Messhina - Camino Marchito"}
+{"i": 97, "es": "Valle Messhina - Ruinas"}
+{"i": 98, "es": "Valle Messhina - Estatua Sagrada"}
+{"i": 99, "es": "Valle Messhina - Cueva Peq."}
+{"i": 100, "es": "Valle Messhina - Cueva - Altar"}
+{"i": 101, "es": "Valle Messhina - Cueva - Salón"}
+{"i": 102, "es": "Mts. Padova - Entrada Mt. Invierno"}
+{"i": 103, "es": "Mts. Padova - Encrucijada"}
+{"i": 104, "es": "Mts. Padova - Iceberg Medio"}
+{"i": 105, "es": "Mts. Padova - Camino Helado"}
+{"i": 106, "es": "Mts. Padova - Lago sin Hielo"}
+{"i": 107, "es": "Mts. Padova - Campo de Hielo"}
+{"i": 108, "es": "Mts. Padova - Río Caudaloso"}
+{"i": 109, "es": "Mts. Padova - Cueva Bloqueada"}
+{"i": 110, "es": "Mts. Padova - Cueva Gélida"}
+{"i": 111, "es": "Mts. Padova - Sendero Estrecho"}
+{"i": 112, "es": "Mts. Padova - Tumba"}
+{"i": 113, "es": "Mts. Padova - Santuario"}
+{"i": 114, "es": "Mts. Padova - Cascada Bramante"}
+{"i": 115, "es": "Entrada Sant. Palermo"}
+{"i": 116, "es": "Sant. Palermo - S1 Gran Salón"}
+{"i": 117, "es": "Sant. Palermo - S1 Sala Oeste"}
+{"i": 118, "es": "Sant. Palermo - S1 Sala Norte"}
+{"i": 119, "es": "Sant. Palermo - S1 Sala Este"}
+{"i": 120, "es": "Sant. Palermo - S2 Sala 2"}
+{"i": 121, "es": "Sant. Palermo - S2 Sala 1"}
+{"i": 122, "es": "Sant. Palermo - S2 Sala 5"}
+{"i": 123, "es": "Sant. Palermo - S2 Sala 4"}
+{"i": 124, "es": "Sant. Palermo - S2 Sala 6"}
+{"i": 125, "es": "Sant. Palermo - S2 Sala 3"}
+{"i": 126, "es": "Sant. Palermo - S3 Sala 1"}
+{"i": 127, "es": "Sant. Palermo - S3 Sala 2"}
+{"i": 128, "es": "Sant. Palermo - S3 Sala 3"}
+{"i": 129, "es": "Sant. Palermo - S3 Sala 6"}
+{"i": 130, "es": "Sant. Palermo - S3 Sala 5"}
+{"i": 131, "es": "Sant. Palermo - S3 Sala 7"}
+{"i": 132, "es": "Sant. Palermo - S3 Sala 4"}
+{"i": 133, "es": "Sant. Palermo - S3 Sala 8"}
+{"i": 134, "es": "Sant. Palermo - Mini Jardín"}
+{"i": 143, "es": "Sant. Palermo - Verano Fresco"}
+{"i": 144, "es": "Sant. Palermo - Pasillo 4 Estaciones"}
+{"i": 145, "es": "Sant. Palermo - Invierno Gélido"}
+{"i": 146, "es": "Sant. Palermo - Primavera Suave"}
+{"i": 147, "es": "Sant. Palermo - Escalera al Final"}
+{"i": 148, "es": "Sant. Palermo - Otoño Triste"}
+{"i": 149, "es": "Sant. Palermo - Altar Ardiente"}
+{"i": 150, "es": "Sant. Palermo - S2 Sala 8"}
+{"i": 151, "es": "Sant. Palermo - S2 Sala 7"}
+{"i": 152, "es": "Entrada Sant. Subt. Verde"}
+{"i": 153, "es": "Entrada Sant. Subt. Tropical"}
+{"i": 154, "es": "Entrada Sant. Subt. Barranco"}
+{"i": 155, "es": "Entrada Sant. Subt. Iceberg"}
+{"i": 156, "es": "Sant. Subt. Verde Nv. 1"}
+{"i": 157, "es": "Sant. Subt. Verde Fondo"}
+{"i": 158, "es": "Sant. Subt. Tropical Nv. 1"}
+{"i": 159, "es": "Sant. Subt. Tropical Fondo"}
+{"i": 160, "es": "Sant. Subt. Barranco Nv. 1"}
+{"i": 161, "es": "Sant. Subt. Barranco Fondo"}
+{"i": 162, "es": "Sant. Subt. Iceberg Nv. 9"}
+{"i": 163, "es": "Sant. Subt. Iceberg Fondo"}
+{"i": 164, "es": "Sant. Subt. Verde Nv. 2"}
+{"i": 165, "es": "Sant. Subt. Verde Nv. 3"}
+{"i": 166, "es": "Sant. Subt. Tropical Nv. 2"}
+{"i": 167, "es": "Sant. Subt. Tropical Nv. 9"}
+{"i": 168, "es": "Sant. Subt. Barranco Nv. 5"}
+{"i": 169, "es": "Sant. Subt. Barranco Nv. 6"}
+{"i": 170, "es": "Sant. Subt. Iceberg Nv. 7"}
+{"i": 171, "es": "Sant. Subt. Iceberg Nv. 8"}
+{"i": 172, "es": "Sant. Subt. Verde Nv. 4"}
+{"i": 173, "es": "Sant. Subt. Verde Nv. 5"}
+{"i": 174, "es": "Sant. Subt. Tropical Nv. 3"}
+{"i": 175, "es": "Sant. Subt. Tropical Nv. 8"}
+{"i": 176, "es": "Sant. Subt. Barranco Nv. 4"}
+{"i": 177, "es": "Sant. Subt. Barranco Nv. 7"}
+{"i": 178, "es": "Sant. Subt. Iceberg Nv. 5"}
+{"i": 179, "es": "Sant. Subt. Iceberg Nv. 6"}
+{"i": 180, "es": "Sant. Subt. Verde Nv. 6"}
+{"i": 181, "es": "Sant. Subt. Verde Nv. 7"}
+{"i": 182, "es": "Sant. Subt. Tropical Nv. 4"}
+{"i": 183, "es": "Sant. Subt. Tropical Nv. 7"}
+{"i": 184, "es": "Sant. Subt. Barranco Nv. 3"}
+{"i": 185, "es": "Sant. Subt. Barranco Nv. 8"}
+{"i": 186, "es": "Sant. Subt. Iceberg Nv. 3"}
+{"i": 187, "es": "Sant. Subt. Iceberg Nv. 4"}
+{"i": 188, "es": "Sant. Subt. Verde Nv. 8"}
+{"i": 189, "es": "Sant. Subt. Verde Nv. 9"}
+{"i": 190, "es": "Sant. Subt. Tropical Nv. 5"}
+{"i": 191, "es": "Sant. Subt. Tropical Nv. 6"}
+{"i": 192, "es": "Sant. Subt. Barranco Nv. 2"}
+{"i": 193, "es": "Sant. Subt. Barranco Nv. 9"}
+{"i": 194, "es": "Sant. Subt. Iceberg Nv. 1"}
+{"i": 195, "es": "Sant. Subt. Iceberg Nv. 2"}
+{"i": 196, "es": "Ciudad Lejana"}
+{"i": 202, "es": "DUMY_06"}
+{"i": 203, "es": "DUMY_07"}
+{"i": 204, "es": "DUMY_08"}
+{"i": 205, "es": "DUMY_09"}
+{"i": 206, "es": "DUMY_10"}

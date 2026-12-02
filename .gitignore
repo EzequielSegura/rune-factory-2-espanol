@@ -1,0 +1,7 @@
+# Nunca subir el juego ni lo generado a partir de él
+*.nds
+*.sav
+*.dsv
+kit/trabajo/
+kit/salida/
+__pycache__/

@@ -1,0 +1,23 @@
+{"i": 0, "es": "Cargar datos"}
+{"i": 1, "es": "Elige los datos guardados."}
+{"i": 2, "es": "Ya existen datos guardados.\n¿Seguro que quieres sobrescribirlos?"}
+{"i": 3, "es": "¿Cargar los datos guardados?"}
+{"i": 4, "es": "Cargando..."}
+{"i": 5, "es": "¿Borrar los datos guardados?"}
+{"i": 6, "es": "Datos borrados."}
+{"i": 7, "es": "Granja"}
+{"i": 8, "es": "Año"}
+{"i": 9, "es": "Primavera"}
+{"i": 10, "es": "Verano"}
+{"i": 11, "es": "Otoño"}
+{"i": 12, "es": "Invierno"}
+{"i": 13, "es": "Día"}
+{"i": 14, "es": "AM"}
+{"i": 15, "es": "PM"}
+{"i": 16, "es": ":"}
+{"i": 17, "es": "Error al cargar."}
+{"i": 18, "es": "Borrar datos"}
+{"i": 19, "es": "Empezar juego"}
+{"i": 20, "es": "Los últimos datos guardados estaban dañados. \n"}
+{"i": 21, "es": "Los datos guardados estaban dañados,\npor lo que se han borrado."}
+{"i": 22, "es": "No se pudo acceder a los datos del juego.\nApaga la consola y vuelve a\ninsertar la tarjeta de juego."}

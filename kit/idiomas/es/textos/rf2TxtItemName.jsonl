@@ -1,0 +1,733 @@
+{"i": 0, "es": "COL"}
+{"i": 1, "es": "NABO ROSA"}
+{"i": 2, "es": "MELÓN ROSA"}
+{"i": 3, "es": "CEBOLLA"}
+{"i": 4, "es": "CALABAZA"}
+{"i": 5, "es": "PEPINO"}
+{"i": 6, "es": "MAÍZ"}
+{"i": 7, "es": "TOMATE"}
+{"i": 8, "es": "BERENJENA"}
+{"i": 9, "es": "BONIATO"}
+{"i": 10, "es": "PAPA"}
+{"i": 11, "es": "ZANAHORIA"}
+{"i": 12, "es": "PIMIENTO VERDE"}
+{"i": 13, "es": "ESPINACA"}
+{"i": 14, "es": "NABO"}
+{"i": 15, "es": "RÁBANO DAIKON"}
+{"i": 16, "es": "PUERRO"}
+{"i": 17, "es": "COL BLANCA"}
+{"i": 18, "es": "FRUTA PICANTE"}
+{"i": 19, "es": "BROTE DE BAMBÚ"}
+{"i": 20, "es": "COL DORADA"}
+{"i": 21, "es": "CALABAZA DORADA"}
+{"i": 22, "es": "PAPA DORADA"}
+{"i": 23, "es": "NABO DORADO"}
+{"i": 24, "es": "FRESA"}
+{"i": 25, "es": "PIÑA"}
+{"i": 26, "es": "UVA"}
+{"i": 27, "es": "MANZANA"}
+{"i": 28, "es": "NARANJA"}
+{"i": 29, "es": "HIERBA JUGUETE"}
+{"i": 30, "es": "GOTA LUNAR"}
+{"i": 31, "es": "GATO ROSA"}
+{"i": 32, "es": "AZUL ENCANTO"}
+{"i": 33, "es": "HIERBA MEDICINAL"}
+{"i": 34, "es": "HIERBA ANTÍDOTO"}
+{"i": 35, "es": "HIERBA NEGRA"}
+{"i": 36, "es": "HIERBA NARANJA"}
+{"i": 37, "es": "HIERBA ROJA"}
+{"i": 38, "es": "HIERBA AMARILLA"}
+{"i": 39, "es": "HIERBA AZUL"}
+{"i": 40, "es": "HIERBA VERDE"}
+{"i": 41, "es": "HIERBA MORADA"}
+{"i": 42, "es": "HIERBA ÍNDIGO"}
+{"i": 43, "es": "HIERBA BLANCA"}
+{"i": 44, "es": "MALEZA"}
+{"i": 45, "es": "HIERBA SECA"}
+{"i": 46, "es": "HIERBA CEREZA"}
+{"i": 47, "es": "HIERBA LÁMPARA"}
+{"i": 48, "es": "CRISTAL AZUL"}
+{"i": 49, "es": "FLOR ESMERIL"}
+{"i": 50, "es": "HOJA DE HIERRO"}
+{"i": 51, "es": "TRÉBOL 4 HOJAS"}
+{"i": 52, "es": "FLOR DE FUEGO"}
+{"i": 53, "es": "CRISTAL VERDE"}
+{"i": 54, "es": "HIERBA NOEL"}
+{"i": 55, "es": "HIERBA OTOÑO"}
+{"i": 56, "es": "HIERBA POMPÓN"}
+{"i": 57, "es": "CRISTAL ROJO"}
+{"i": 58, "es": "CRISTAL BLANCO"}
+{"i": 59, "es": "REFUERZO PROTEICO"}
+{"i": 60, "es": "SUPL. MENTAL"}
+{"i": 61, "es": "GOMITA VITAL"}
+{"i": 62, "es": "BEBIDA CORAZÓN"}
+{"i": 63, "es": "POCIÓN ANTÍDOTO"}
+{"i": 64, "es": "ANTIPARÁLISIS"}
+{"i": 65, "es": "ROUNDOFF"}
+{"i": 66, "es": "MEDIC. RESFRIADO"}
+{"i": 67, "es": "FORMUADE"}
+{"i": 68, "es": "HEALTH IT"}
+{"i": 69, "es": "INVINCIROID"}
+{"i": 70, "es": "LEVELIZER"}
+{"i": 71, "es": "ESPECIA FUERTE"}
+{"i": 72, "es": "POLVO DULCE"}
+{"i": 73, "es": "GOTA ÁCIDA"}
+{"i": 74, "es": "HIERBAS MIXTAS"}
+{"i": 75, "es": "PLATO FALLIDO"}
+{"i": 76, "es": "SASH. T. MASU"}
+{"i": 77, "es": "SASH. SALVELINO"}
+{"i": 78, "es": "SASH. ARCOÍRIS"}
+{"i": 79, "es": "SASH. SALMÓN"}
+{"i": 80, "es": "SASH. CEREZO"}
+{"i": 81, "es": "SASH. TAIMEN"}
+{"i": 82, "es": "SASH. PARGO"}
+{"i": 83, "es": "SASH. BRILLO"}
+{"i": 84, "es": "SASH. AMOR"}
+{"i": 85, "es": "SASH. GIRELA"}
+{"i": 86, "es": "SASH. BONITO"}
+{"i": 87, "es": "SASH. SERIOLA"}
+{"i": 88, "es": "SASH. ATÚN"}
+{"i": 89, "es": "SASH. SARDINA"}
+{"i": 90, "es": "SASH. AGUJA"}
+{"i": 91, "es": "SASH. LUCIO"}
+{"i": 92, "es": "SASH. LENGUADO"}
+{"i": 93, "es": "SASH. RODABALLO"}
+{"i": 94, "es": "SASH. OTOÑO"}
+{"i": 95, "es": "SASH. CALAMAR"}
+{"i": 96, "es": "SASH. CAL. SOL"}
+{"i": 97, "es": "SASH. CAL. LÁMP."}
+{"i": 98, "es": "SASH. PEZ GLOBO"}
+{"i": 99, "es": "SASH. LANGOSTA"}
+{"i": 100, "es": "SASH. CAMARÓN"}
+{"i": 101, "es": "VERDURAS FRITAS"}
+{"i": 102, "es": "ARROZ FRITO"}
+{"i": 103, "es": "TORTAS DE COL"}
+{"i": 104, "es": "PAPAS FRITAS"}
+{"i": 105, "es": "CROQUETAS"}
+{"i": 106, "es": "PALOMITAS"}
+{"i": 107, "es": "COPOS DE MAÍZ"}
+{"i": 108, "es": "BERENJENA MISO"}
+{"i": 109, "es": "HUEVOS FRITOS"}
+{"i": 110, "es": "TORTILLA"}
+{"i": 111, "es": "ARROZ OMELET"}
+{"i": 112, "es": "MANZANA ASADA"}
+{"i": 113, "es": "PAN DE CURRY"}
+{"i": 114, "es": "TORRIJA"}
+{"i": 115, "es": "DONAS"}
+{"i": 116, "es": "UDON FRITO"}
+{"i": 117, "es": "TEMPURA"}
+{"i": 118, "es": "HOTCAKES"}
+{"i": 119, "es": "GYOZA"}
+{"i": 120, "es": "RISOTTO"}
+{"i": 121, "es": "CURRY SECO"}
+{"i": 122, "es": "T. MASU SALADA"}
+{"i": 123, "es": "SALVELINO SALADO"}
+{"i": 124, "es": "T. ARCO. SALADA"}
+{"i": 125, "es": "SALMÓN CER. SAL."}
+{"i": 126, "es": "CACHO SALADO"}
+{"i": 127, "es": "SALMÓN SALADO"}
+{"i": 128, "es": "TAIMEN SALADO"}
+{"i": 129, "es": "CARPA FRITA"}
+{"i": 130, "es": "CARASIO FRITO"}
+{"i": 131, "es": "PARGO FRITO"}
+{"i": 132, "es": "GIRELA FRITA"}
+{"i": 133, "es": "PARGO BRIL. FRITO"}
+{"i": 134, "es": "PARGO AMOR FRITO"}
+{"i": 135, "es": "BONITO FRITO"}
+{"i": 136, "es": "CABALLA FRITA"}
+{"i": 137, "es": "SERIOLA FRITA"}
+{"i": 138, "es": "ESPERLANO SALADO"}
+{"i": 139, "es": "ATÚN TERIYAKI"}
+{"i": 140, "es": "SARDINAS SECAS"}
+{"i": 141, "es": "AGUJA FRITA"}
+{"i": 142, "es": "LUCIO SALADO"}
+{"i": 143, "es": "LENGUADO FRITO"}
+{"i": 144, "es": "RODABALLO FRITO"}
+{"i": 145, "es": "LENG. OTOÑO FRITO"}
+{"i": 146, "es": "CALAMAR FRITO"}
+{"i": 147, "es": "CAL. SOL FRITO"}
+{"i": 148, "es": "CAL. LÁMP. FRITO"}
+{"i": 149, "es": "PEZ GLOBO FRITO"}
+{"i": 150, "es": "LANGOSTA ASADA"}
+{"i": 151, "es": "CAMARÓN ASADO"}
+{"i": 152, "es": "LECHE CALIENTE"}
+{"i": 153, "es": "CHOCOLATE CAL."}
+{"i": 154, "es": "LICOR DE UVA"}
+{"i": 155, "es": "CALABAZA HERVIDA"}
+{"i": 156, "es": "ESPINACA HERVIDA"}
+{"i": 157, "es": "HUEVO HERVIDO"}
+{"i": 158, "es": "BONIATO GLASEADO"}
+{"i": 159, "es": "GYOZA HERVIDA"}
+{"i": 160, "es": "MERM. DE FRESA"}
+{"i": 161, "es": "MERM. DE MANZANA"}
+{"i": 162, "es": "MERM. DE UVA"}
+{"i": 163, "es": "MERM. NARANJA"}
+{"i": 164, "es": "FONDUE DE QUESO"}
+{"i": 165, "es": "UDON"}
+{"i": 166, "es": "UDON AL CURRY"}
+{"i": 167, "es": "UDON TEMPURA"}
+{"i": 168, "es": "PAPILLA ARROZ"}
+{"i": 169, "es": "PAPILLA LECHE"}
+{"i": 170, "es": "TAZÓN TEMPURA"}
+{"i": 171, "es": "TAZÓN DE HUEVO"}
+{"i": 172, "es": "ESTOFADO"}
+{"i": 173, "es": "ARROZ AL CURRY"}
+{"i": 174, "es": "CURRY SUPREMO"}
+{"i": 175, "es": "CURRY REAL"}
+{"i": 176, "es": "TÉ RELAJANTE"}
+{"i": 177, "es": "RÁBANO SAZONADO"}
+{"i": 178, "es": "ESTOFADO CEBOLLA"}
+{"i": 179, "es": "MAZORCA"}
+{"i": 180, "es": "BOLA ARROZ ASADA"}
+{"i": 181, "es": "BONIATO ASADO"}
+{"i": 182, "es": "TOSTADA"}
+{"i": 183, "es": "ROLLO MERMELADA"}
+{"i": 184, "es": "ROLLO MANTEQUILLA"}
+{"i": 185, "es": "PIZZA"}
+{"i": 186, "es": "PIZZA MARINERA"}
+{"i": 187, "es": "DORIA"}
+{"i": 188, "es": "DORIA MARINERA"}
+{"i": 189, "es": "GRATINADO"}
+{"i": 190, "es": "GRATIN. MARINERO"}
+{"i": 191, "es": "BONIATO DULCE"}
+{"i": 192, "es": "GALLETA"}
+{"i": 193, "es": "GALLETA CHOCO."}
+{"i": 194, "es": "PASTEL"}
+{"i": 195, "es": "PASTEL CHOCOLATE"}
+{"i": 196, "es": "TARTA DE QUESO"}
+{"i": 197, "es": "TARTA MANZANA"}
+{"i": 198, "es": "JUGO DE PIÑA"}
+{"i": 199, "es": "JUGO DE TOMATE"}
+{"i": 200, "es": "JUGO DE UVA"}
+{"i": 201, "es": "JUGO NARANJA"}
+{"i": 202, "es": "JUGO MANZANA"}
+{"i": 203, "es": "LECHE DE FRESA"}
+{"i": 204, "es": "JUGO DE FRUTAS"}
+{"i": 205, "es": "BATIDO FRUTAS"}
+{"i": 206, "es": "JUGO VERDURAS"}
+{"i": 207, "es": "BATIDO VERDURAS"}
+{"i": 208, "es": "JUGO MIXTO"}
+{"i": 209, "es": "BATIDO MIXTO"}
+{"i": 210, "es": "KÉTCHUP"}
+{"i": 211, "es": "MANTEQUILLA"}
+{"i": 212, "es": "JUGO DORADO"}
+{"i": 213, "es": "PRELUDIO AMOR"}
+{"i": 214, "es": "JUGO PICANTE"}
+{"i": 215, "es": "PAN AL VAPOR"}
+{"i": 216, "es": "PAN DE QUESO"}
+{"i": 217, "es": "BOLLO DE CARNE"}
+{"i": 218, "es": "MANJU CHINO"}
+{"i": 219, "es": "MANJU DE CURRY"}
+{"i": 220, "es": "GYOZA AL VAPOR"}
+{"i": 221, "es": "BIZCOCHO"}
+{"i": 222, "es": "PASTEL AL VAPOR"}
+{"i": 223, "es": "PUDÍN"}
+{"i": 224, "es": "PUDÍN CALABAZA"}
+{"i": 225, "es": "BOLLITOS"}
+{"i": 226, "es": "ENSALADA"}
+{"i": 227, "es": "SÁNDWICH"}
+{"i": 228, "es": "SÁNDWICH FRUTAS"}
+{"i": 229, "es": "NABO ENCURTIDO"}
+{"i": 230, "es": "ENCURTIDOS"}
+{"i": 231, "es": "ARROZ CON SETAS"}
+{"i": 232, "es": "PAN DE PASAS"}
+{"i": 233, "es": "HELADO"}
+{"i": 234, "es": "HOJAS TÉ RELAJ."}
+{"i": 235, "es": "BOLA DE ARROZ"}
+{"i": 236, "es": "PAN"}
+{"i": 237, "es": "ARROZ SALMÓN"}
+{"i": 238, "es": "ENCURTIDO MIXTO"}
+{"i": 239, "es": "PARAÍSO NABO"}
+{"i": 240, "es": "ARROZ"}
+{"i": 241, "es": "CHOCOLATE"}
+{"i": 242, "es": "VINO"}
+{"i": 243, "es": "HIERBA JUVENTUD"}
+{"i": 244, "es": "LECHE PEQUEÑA"}
+{"i": 245, "es": "LECHE MEDIANA"}
+{"i": 246, "es": "LECHE GRANDE"}
+{"i": 247, "es": "HUEVO PEQUEÑO"}
+{"i": 248, "es": "HUEVO MEDIANO"}
+{"i": 249, "es": "HUEVO GRANDE"}
+{"i": 250, "es": "MAYONESA PEQ."}
+{"i": 251, "es": "MAYONESA MED."}
+{"i": 252, "es": "MAYONESA GRANDE"}
+{"i": 253, "es": "QUESO PEQUEÑO"}
+{"i": 254, "es": "QUESO MEDIANO"}
+{"i": 255, "es": "QUESO GRANDE"}
+{"i": 256, "es": "YOGUR PEQUEÑO"}
+{"i": 257, "es": "YOGUR MEDIANO"}
+{"i": 258, "es": "YOGUR GRANDE"}
+{"i": 259, "es": "MIEL"}
+{"i": 260, "es": "HARINA"}
+{"i": 261, "es": "ACEITE"}
+{"i": 262, "es": "CURRY EN POLVO"}
+{"i": 263, "es": "MASA BOLLITOS"}
+{"i": 264, "es": "ESPADA ANCHA"}
+{"i": 265, "es": "ESPADA DE ACERO"}
+{"i": 266, "es": "ESPADA DE VIENTO"}
+{"i": 267, "es": "ESPADA ACUÁTICA"}
+{"i": 268, "es": "DEFENSOR"}
+{"i": 269, "es": "HOJA AÉREA"}
+{"i": 270, "es": "HOJA ARDIENTE"}
+{"i": 271, "es": "SAKURA"}
+{"i": 272, "es": "HOJA DE SUERTE"}
+{"i": 273, "es": "ESPADA PLATINO"}
+{"i": 274, "es": "RAVENTINE"}
+{"i": 275, "es": "ICIFIER"}
+{"i": 276, "es": "DEVORAALMAS"}
+{"i": 277, "es": "HOJA ESTRUENDO"}
+{"i": 278, "es": "MATADRAGONES"}
+{"i": 279, "es": "MANCHA SOLAR"}
+{"i": 280, "es": "SABLE ESTELAR"}
+{"i": 281, "es": "ESPADA GAIA"}
+{"i": 282, "es": "GRANTALE"}
+{"i": 283, "es": "HOJA DEL CAOS"}
+{"i": 284, "es": "HOJA RÚNICA"}
+{"i": 285, "es": "ESPADA ACERO+"}
+{"i": 286, "es": "ESPADA PLATINO+"}
+{"i": 287, "es": "ALFANJE"}
+{"i": 288, "es": "RASCAESPALDAS"}
+{"i": 289, "es": "DURANDEL"}
+{"i": 290, "es": "GRAVIOS"}
+{"i": 291, "es": "ESPADA ESPLÉNDIDA"}
+{"i": 292, "es": "CLAYMORE"}
+{"i": 293, "es": "ZWEIHANDER"}
+{"i": 294, "es": "SABLE DE LLAMAS"}
+{"i": 295, "es": "HOJA CICLÓN"}
+{"i": 296, "es": "CORTADOR BAILE"}
+{"i": 297, "es": "ESPADÓN"}
+{"i": 298, "es": "CIELO ROTO"}
+{"i": 299, "es": "GRAN ARRASADOR"}
+{"i": 300, "es": "HOJA OJOS AZULES"}
+{"i": 301, "es": "HOJA VENENOSA"}
+{"i": 302, "es": "CORTAACERO"}
+{"i": 303, "es": "FLAMBERGE"}
+{"i": 304, "es": "HOJA RESPLANDOR"}
+{"i": 305, "es": "SOMBRA TERRESTRE"}
+{"i": 306, "es": "BIOARRASADOR"}
+{"i": 307, "es": "CASTIGADOR"}
+{"i": 308, "es": "CORTAMAR"}
+{"i": 309, "es": "VOLCAÑÓN"}
+{"i": 310, "es": "CORONA DE NIEVE"}
+{"i": 311, "es": "SOMBRA LUNAR"}
+{"i": 312, "es": "OMNIELEMENTAL"}
+{"i": 313, "es": "ZWEIHANDER+"}
+{"i": 314, "es": "FLAMBERGE+"}
+{"i": 315, "es": "KATZBALGER"}
+{"i": 316, "es": "CUCHILLO GRANDE"}
+{"i": 317, "es": "KATANA"}
+{"i": 318, "es": "BALMUNG"}
+{"i": 319, "es": "SUPERPSICO"}
+{"i": 320, "es": "LANZA"}
+{"i": 321, "es": "PICA"}
+{"i": 322, "es": "LANZA AGUJA"}
+{"i": 323, "es": "ALABARDA"}
+{"i": 324, "es": "LANZA DE AGUA"}
+{"i": 325, "es": "LANZA DE SANGRE"}
+{"i": 326, "es": "BASTÓN DE MADERA"}
+{"i": 327, "es": "LANZA VENENO"}
+{"i": 328, "es": "CORSESCA"}
+{"i": 329, "es": "TUMBA SILENTE"}
+{"i": 330, "es": "PICA LLAMARADA"}
+{"i": 331, "es": "PICA PESADA"}
+{"i": 332, "es": "ISEBERK"}
+{"i": 333, "es": "METUS"}
+{"i": 334, "es": "BASTÓN DE MONJE"}
+{"i": 335, "es": "OVERBREAK"}
+{"i": 336, "es": "BRIONAC"}
+{"i": 337, "es": "PICA DE PLUMAS"}
+{"i": 338, "es": "BELVAROSE"}
+{"i": 339, "es": "BJOR"}
+{"i": 340, "es": "GUNGNIR"}
+{"i": 341, "es": "PICA+"}
+{"i": 342, "es": "CORSESCA+"}
+{"i": 343, "es": "TRIDENTE"}
+{"i": 344, "es": "HORCA"}
+{"i": 345, "es": "COLMILLO DRAGÓN"}
+{"i": 346, "es": "GÁE BOLG"}
+{"i": 347, "es": "PICA MÁGICA"}
+{"i": 348, "es": "MARTILLO VIEJO"}
+{"i": 349, "es": "MARTILLO HIERRO"}
+{"i": 350, "es": "MARTILLO PLATA"}
+{"i": 351, "es": "MARTILLO DORADO"}
+{"i": 352, "es": "MART. PLATINO"}
+{"i": 353, "es": "MART. BATALLA"}
+{"i": 354, "es": "MART. GUERRA"}
+{"i": 355, "es": "GRAN MARTILLO"}
+{"i": 356, "es": "SCHNABEL"}
+{"i": 357, "es": "MART. GIGANTE"}
+{"i": 358, "es": "MYURNIL"}
+{"i": 359, "es": "MART. DE PÚAS"}
+{"i": 360, "es": "MART. DE LLAMAS"}
+{"i": 361, "es": "MART. DE HIELO"}
+{"i": 362, "es": "MART. CELESTE"}
+{"i": 363, "es": "MART. GRAVITA"}
+{"i": 364, "es": "MART. DE HUESO"}
+{"i": 365, "es": "MART. CRISTAL"}
+{"i": 366, "es": "MART. GUERRA+"}
+{"i": 367, "es": "MART. GIGANTE+"}
+{"i": 368, "es": "MARTILLO"}
+{"i": 369, "es": "HACHA OXIDADA"}
+{"i": 370, "es": "HACHA DE TALA"}
+{"i": 371, "es": "HACHA MADERERA"}
+{"i": 372, "es": "HACHA MONTAÑA"}
+{"i": 373, "es": "HACHA MILAGRO"}
+{"i": 374, "es": "HACHA BATALLA"}
+{"i": 375, "es": "HACHA LARGA"}
+{"i": 376, "es": "ALLDALE"}
+{"i": 377, "es": "GRAN HACHA"}
+{"i": 378, "es": "HACHA DEMONIO"}
+{"i": 379, "es": "HACHA CRECIENTE"}
+{"i": 380, "es": "VERDUGO"}
+{"i": 381, "es": "HACHA DE CALOR"}
+{"i": 382, "es": "HACHA ESCARCHA"}
+{"i": 383, "es": "TOMAHAWK"}
+{"i": 384, "es": "HACHA DE ROCA"}
+{"i": 385, "es": "DOBLE FILO"}
+{"i": 386, "es": "HACHA SANTA"}
+{"i": 387, "es": "HACHA LARGA+"}
+{"i": 388, "es": "HACHA CRECIENTE+"}
+{"i": 389, "es": "HACHA"}
+{"i": 390, "es": "HOZ OXIDADA"}
+{"i": 391, "es": "HOZ DE HIERRO"}
+{"i": 392, "es": "HOZ DE CALIDAD"}
+{"i": 393, "es": "SUPERHOZ"}
+{"i": 394, "es": "HOZ LEGENDARIA"}
+{"i": 395, "es": "HOZ"}
+{"i": 396, "es": "REGADERA VIEJA"}
+{"i": 397, "es": "REGADERA DE LATA"}
+{"i": 398, "es": "REGADERA LEÓN"}
+{"i": 399, "es": "REGADERA ARCOÍRIS"}
+{"i": 400, "es": "REGADERA ALEGRÍA"}
+{"i": 401, "es": "REGADERA"}
+{"i": 402, "es": "AZADA OXIDADA"}
+{"i": 403, "es": "AZADA ROBUSTA"}
+{"i": 404, "es": "AZADA CURTIDA"}
+{"i": 405, "es": "AZADA BRILLANTE"}
+{"i": 406, "es": "AZADA BENDITA"}
+{"i": 407, "es": "AZADA"}
+{"i": 408, "es": "CAÑA VIEJA"}
+{"i": 409, "es": "CAÑA PRINCIPIANTE"}
+{"i": 410, "es": "CAÑA INTERMEDIA"}
+{"i": 411, "es": "CAÑA FAMOSA"}
+{"i": 412, "es": "CAÑA SAGRADA"}
+{"i": 413, "es": "CAÑA"}
+{"i": 414, "es": "VARA"}
+{"i": 415, "es": "BASTÓN"}
+{"i": 416, "es": "BASTÓN DE PLATA"}
+{"i": 417, "es": "BASTÓN LLAMARADA"}
+{"i": 418, "es": "BASTÓN DE HIELO"}
+{"i": 419, "es": "PARARRAYOS"}
+{"i": 420, "es": "BASTÓN DE TIERRA"}
+{"i": 421, "es": "BASTÓN HECHICERO"}
+{"i": 422, "es": "BASTÓN MAGO"}
+{"i": 423, "es": "BASTÓN RÚNICO"}
+{"i": 424, "es": "BASTÓN MAGO+"}
+{"i": 425, "es": "ESCOBA MÁGICA"}
+{"i": 426, "es": "ESCUDO PEQUEÑO"}
+{"i": 427, "es": "ESCUDO BRONCE"}
+{"i": 428, "es": "ESCUDO REDONDO"}
+{"i": 429, "es": "ESCUDO PLATINO"}
+{"i": 430, "es": "ESCUDO PESADO"}
+{"i": 431, "es": "ESCUDO CABALLERO"}
+{"i": 432, "es": "ESCUDO RÚNICO"}
+{"i": 433, "es": "ESCUDO MÁGICO"}
+{"i": 434, "es": "ESCUDO PRISMA"}
+{"i": 435, "es": "ESCUDO ELEMENTAL"}
+{"i": 436, "es": "ESCUDO DEL CAOS"}
+{"i": 437, "es": "ESCUDO TORTUGA"}
+{"i": 438, "es": "ESCUDO DE HUESO"}
+{"i": 439, "es": "ESCUDO NORMANDO"}
+{"i": 440, "es": "ESCUDO ARCANO"}
+{"i": 441, "es": "ANILLO AGUAMARINA"}
+{"i": 442, "es": "ANILLO AMATISTA"}
+{"i": 443, "es": "ANILLO ESMERALDA"}
+{"i": 444, "es": "ANILLO ZAFIRO"}
+{"i": 445, "es": "ANILLO DIAMANTE"}
+{"i": 446, "es": "ANILLO RUBÍ"}
+{"i": 447, "es": "ANILLO FELIZ"}
+{"i": 448, "es": "ANILLO MALDITO"}
+{"i": 449, "es": "ANILLO DE FUEGO"}
+{"i": 450, "es": "ANILLO DE VIENTO"}
+{"i": 451, "es": "ANILLO DE AGUA"}
+{"i": 452, "es": "ANILLO DE TIERRA"}
+{"i": 453, "es": "ANILLO DE PLATA"}
+{"i": 454, "es": "ANILLO DE ORO"}
+{"i": 455, "es": "ANILLO PLATINO"}
+{"i": 456, "es": "ANILLO CRÍTICO"}
+{"i": 457, "es": "ANILLO SILENCIO"}
+{"i": 458, "es": "ANILLO PARÁLISIS"}
+{"i": 459, "es": "ANILLO VENENO"}
+{"i": 460, "es": "ANILLO MÁGICO"}
+{"i": 461, "es": "BRAZALETE BARATO"}
+{"i": 462, "es": "BRAZALETE BRONCE"}
+{"i": 463, "es": "BRAZALETE PLATA"}
+{"i": 464, "es": "BRAZALETE ORO"}
+{"i": 465, "es": "BRAZ. PLATINO"}
+{"i": 466, "es": "BROCHE AGUAMARINA"}
+{"i": 467, "es": "BROCHE AMATISTA"}
+{"i": 468, "es": "BROCHE ESMERALDA"}
+{"i": 469, "es": "BROCHE ZAFIRO"}
+{"i": 470, "es": "BROCHE DIAMANTE"}
+{"i": 471, "es": "BROCHE RUBÍ"}
+{"i": 472, "es": "COLGANTE"}
+{"i": 473, "es": "COLG. CORAZÓN"}
+{"i": 474, "es": "COLG. ESTRELLA"}
+{"i": 475, "es": "COLGANTE SOL"}
+{"i": 476, "es": "COLG. TORMENTA"}
+{"i": 477, "es": "COLG. LÁGRIMA"}
+{"i": 478, "es": "COLG. TIERRA"}
+{"i": 479, "es": "HORQUILLA PLATA"}
+{"i": 480, "es": "HORQUILLA ORO"}
+{"i": 481, "es": "AMULETO"}
+{"i": 482, "es": "PENDIENTE"}
+{"i": 483, "es": "SOMBRERO FINO"}
+{"i": 484, "es": "ENCANTO"}
+{"i": 485, "es": "CINTURÓN CUERO"}
+{"i": 486, "es": "GOLPE SUERTE"}
+{"i": 487, "es": "TALISMÁN"}
+{"i": 488, "es": "CINTURÓN CAMPEÓN"}
+{"i": 489, "es": "GUANTES DE CUERO"}
+{"i": 490, "es": "GUANTES DE CAMPO"}
+{"i": 491, "es": "ALFILER"}
+{"i": 492, "es": "ARETE"}
+{"i": 493, "es": "HACHIMAKI"}
+{"i": 494, "es": "GORRO DE PLUMAS"}
+{"i": 495, "es": "GUANTES PODER"}
+{"i": 496, "es": "GAFAS DE MARCA"}
+{"i": 497, "es": "CAPUCHA IGNÍFUGA"}
+{"i": 498, "es": "AMULETO MALIGNO"}
+{"i": 499, "es": "PENDIENTE MÁGICO"}
+{"i": 500, "es": "ANILLO ESCUDO"}
+{"i": 501, "es": "ROSARIO"}
+{"i": 502, "es": "INSIGNIA VALOR"}
+{"i": 503, "es": "BOTAS DE PLUMAS"}
+{"i": 504, "es": "BOTAS PESADAS"}
+{"i": 505, "es": "BOTAS DE CUERO"}
+{"i": 506, "es": "BOTAS CABALLERO"}
+{"i": 507, "es": "PRUEBA HEROÍSMO"}
+{"i": 508, "es": "PRUEBA SABIDURÍA"}
+{"i": 509, "es": "GORRO DE PUNTO"}
+{"i": 510, "es": "BUFANDA DE PUNTO"}
+{"i": 511, "es": "BUFANDA SUAVE"}
+{"i": 512, "es": "ARTE DEL ATAQUE"}
+{"i": 513, "es": "ARTE DE DEFENSA"}
+{"i": 514, "es": "ARTE DE MAGIA"}
+{"i": 515, "es": "SACO DE PIELES"}
+{"i": 516, "es": "CESTA COSECHA"}
+{"i": 517, "es": "CEPILLO"}
+{"i": 518, "es": "TIJERAS"}
+{"i": 519, "es": "ORDEÑADORA"}
+{"i": 520, "es": "BOTELLA VACÍA"}
+{"i": 521, "es": "POCIÓN RECUPER."}
+{"i": 522, "es": "POCIÓN CURATIVA"}
+{"i": 523, "es": "POCIÓN MISTERIO"}
+{"i": 524, "es": "GUANTE MASCOTA"}
+{"i": 525, "es": "LUPA"}
+{"i": 526, "es": "SEM. NABO"}
+{"i": 527, "es": "SEM. PAPA"}
+{"i": 528, "es": "SEM. PEPINO"}
+{"i": 529, "es": "SEM. FRESA"}
+{"i": 530, "es": "SEM. COL"}
+{"i": 531, "es": "SEM. GOTA LUNAR"}
+{"i": 532, "es": "SEM. H. JUGUETE"}
+{"i": 533, "es": "SEM. TOMATE"}
+{"i": 534, "es": "SEM. MAÍZ"}
+{"i": 535, "es": "SEM. CEBOLLA"}
+{"i": 536, "es": "SEM. CALABAZA"}
+{"i": 537, "es": "SEM. PIÑA"}
+{"i": 538, "es": "SEM. GATO ROSA"}
+{"i": 539, "es": "SEM. BERENJENA"}
+{"i": 540, "es": "SEM. ZANAHORIA"}
+{"i": 541, "es": "SEM. BONIATO"}
+{"i": 542, "es": "SEM. ESPINACA"}
+{"i": 543, "es": "SEM. PIMIENTO"}
+{"i": 544, "es": "SEM. AZUL ENC."}
+{"i": 545, "es": "SEM. HIERBA"}
+{"i": 546, "es": "SEM. H. CEREZA"}
+{"i": 547, "es": "SEM. H. LÁMPARA"}
+{"i": 548, "es": "SEM. CR. AZUL"}
+{"i": 549, "es": "SEM. F. ESMERIL"}
+{"i": 550, "es": "SEM. HOJA HIERRO"}
+{"i": 551, "es": "SEM. TRÉBOL"}
+{"i": 552, "es": "SEM. F. DE FUEGO"}
+{"i": 553, "es": "SEM. CR. VERDE"}
+{"i": 554, "es": "SEM. H. NOEL"}
+{"i": 555, "es": "SEM. H. OTOÑO"}
+{"i": 556, "es": "SEM. H. POMPÓN"}
+{"i": 557, "es": "SEM. CR. ROJO"}
+{"i": 558, "es": "SEM. CR. BLANCO"}
+{"i": 559, "es": "SEM. NABO ROSA"}
+{"i": 560, "es": "SEM. DAIKON"}
+{"i": 561, "es": "SEM. PUERRO"}
+{"i": 562, "es": "SEM. COL BLANCA"}
+{"i": 563, "es": "SEM. COL DORADA"}
+{"i": 564, "es": "SEM. CAL. DORADA"}
+{"i": 565, "es": "SEM. PAPA DORADA"}
+{"i": 566, "es": "SEM. NABO DORADO"}
+{"i": 567, "es": "SEM. MELÓN ROSA"}
+{"i": 568, "es": "SEM. FR. PICANTE"}
+{"i": 569, "es": "BOLA DE FUEGO"}
+{"i": 570, "es": "LÁSER DE AGUA"}
+{"i": 571, "es": "ABSORBE VIDA"}
+{"i": 572, "es": "CURAR"}
+{"i": 573, "es": "PÚA DE PIEDRA"}
+{"i": 574, "es": "VIENTO SÓNICO"}
+{"i": 575, "es": "MEDICACIÓN"}
+{"i": 576, "es": "ESCAPE"}
+{"i": 577, "es": "BRILLO"}
+{"i": 594, "es": "RUPTURA DRAGÓN"}
+{"i": 595, "es": "ONDA DE PODER"}
+{"i": 596, "es": "TAJO VELOZ"}
+{"i": 597, "es": "ATAQUE IMPETUOSO"}
+{"i": 598, "es": "TRIPLE GOLPE"}
+{"i": 599, "es": "HOJA DE TORMENTA"}
+{"i": 600, "es": "HOJA INGENUA"}
+{"i": 601, "es": "GOLPE ESTOCADA"}
+{"i": 602, "es": "GOLPE RELÁMPAGO"}
+{"i": 603, "es": "CIEN GOLPES"}
+{"i": 604, "es": "CAÍDA MARTILLO"}
+{"i": 605, "es": "GIRO GIGANTE"}
+{"i": 606, "es": "TIRO FUERTE"}
+{"i": 607, "es": "CONCIERTO ESPEC."}
+{"i": 608, "es": "MARCHA GOLPES"}
+{"i": 609, "es": "VALS INQUISITIVO"}
+{"i": 610, "es": "AGENTE NEUTRO"}
+{"i": 611, "es": "VERDIFICADOR"}
+{"i": 612, "es": "FÓRMULA A"}
+{"i": 613, "es": "FÓRMULA B"}
+{"i": 614, "es": "FÓRMULA C"}
+{"i": 615, "es": "JARABE AMISTOSO"}
+{"i": 616, "es": "BESO DE CUPIDO"}
+{"i": 617, "es": "COMIDA MASCOTA"}
+{"i": 618, "es": "PIENSO"}
+{"i": 619, "es": "LANA PEQUEÑA"}
+{"i": 620, "es": "LANA MEDIANA"}
+{"i": 621, "es": "LANA GRANDE"}
+{"i": 622, "es": "OVILLO PEQUEÑO"}
+{"i": 623, "es": "OVILLO MEDIANO"}
+{"i": 624, "es": "OVILLO GRANDE"}
+{"i": 625, "es": "CHATARRA"}
+{"i": 626, "es": "HIERRO"}
+{"i": 627, "es": "BRONCE"}
+{"i": 628, "es": "PLATA"}
+{"i": 629, "es": "ORO"}
+{"i": 630, "es": "PLATINO"}
+{"i": 631, "es": "DIAMANTE"}
+{"i": 632, "es": "RUBÍ"}
+{"i": 633, "es": "ESMERALDA"}
+{"i": 634, "es": "ZAFIRO"}
+{"i": 635, "es": "AMATISTA"}
+{"i": 636, "es": "AGUAMARINA"}
+{"i": 637, "es": "TELA BARATA"}
+{"i": 638, "es": "TELA DE CALIDAD"}
+{"i": 639, "es": "TELA DE SEDA"}
+{"i": 640, "es": "PUNTA DE FLECHA"}
+{"i": 641, "es": "PRUEBA GUERRERO"}
+{"i": 642, "es": "PEGAMENTO"}
+{"i": 643, "es": "VENDA BARATA"}
+{"i": 644, "es": "PÓLVORA"}
+{"i": 645, "es": "CRISTAL TIERRA"}
+{"i": 646, "es": "CUERNO DEMONIO"}
+{"i": 647, "es": "SANGRE DEMONIO"}
+{"i": 648, "es": "POLVO MÁGICO"}
+{"i": 649, "es": "CRISTAL MÁGICO"}
+{"i": 650, "es": "HOMBRERA"}
+{"i": 651, "es": "UÑA DE GIGANTE"}
+{"i": 652, "es": "GUANTES GIGANTE"}
+{"i": 653, "es": "TROZO MARTILLO"}
+{"i": 654, "es": "PIEL INSECTO"}
+{"i": 655, "es": "MANDÍBULA INSECT."}
+{"i": 656, "es": "CUERDA FUERTE"}
+{"i": 657, "es": "CUERDA BRILLANTE"}
+{"i": 658, "es": "PIEL MOTEADA"}
+{"i": 659, "es": "CUERNO DURO"}
+{"i": 660, "es": "COLA ESCORPIÓN"}
+{"i": 661, "es": "PINZA ESCORPIÓN"}
+{"i": 662, "es": "GARRA PANTERA"}
+{"i": 663, "es": "COLMILLO FURIA"}
+{"i": 664, "es": "COLMILLO LOBO"}
+{"i": 665, "es": "PIEL DE CALIDAD"}
+{"i": 666, "es": "CUERNO TORO"}
+{"i": 667, "es": "ALA DE AVE"}
+{"i": 668, "es": "CRISTAL VIENTO"}
+{"i": 669, "es": "PIEL"}
+{"i": 670, "es": "RAÍZ"}
+{"i": 671, "es": "ESPORA"}
+{"i": 672, "es": "POLVO VENENOSO"}
+{"i": 673, "es": "TALLO PLANTA"}
+{"i": 674, "es": "LIANA FUERTE"}
+{"i": 675, "es": "FÓSIL DE PEZ"}
+{"i": 676, "es": "CRISTAL AGUA"}
+{"i": 677, "es": "CAPARAZÓN"}
+{"i": 678, "es": "CRISTAL FUEGO"}
+{"i": 679, "es": "CAPUCHA"}
+{"i": 680, "es": "CALAVERA"}
+{"i": 681, "es": "EMPUÑADURA ROTA"}
+{"i": 682, "es": "CAJA ROTA"}
+{"i": 683, "es": "POLVO DE HADA"}
+{"i": 684, "es": "CRISTAL PEQUEÑO"}
+{"i": 685, "es": "PELUSA LANUDA"}
+{"i": 686, "es": "PÁGINA PERDIDA 1"}
+{"i": 687, "es": "DATOS CIUDAD"}
+{"i": 688, "es": "TICKET YUE"}
+{"i": 689, "es": "COLG. BENDICIÓN"}
+{"i": 690, "es": "ANILLO RECUERDO"}
+{"i": 691, "es": "LIBRO SAGRADO"}
+{"i": 692, "es": "LIBRO DE BARRETT"}
+{"i": 693, "es": "BUFANDA ROJA"}
+{"i": 694, "es": "CARTA"}
+{"i": 695, "es": "ESTETOSCOPIO"}
+{"i": 696, "es": "ANILLO COMPROMISO"}
+{"i": 697, "es": "BOLA DE CRISTAL"}
+{"i": 698, "es": "PIEDRA REDONDA"}
+{"i": 699, "es": "RAMO 100 ROSAS"}
+{"i": 700, "es": "ESPADA DE TANYA"}
+{"i": 701, "es": "PIEDRA SOMBRA"}
+{"i": 702, "es": "MENA MESSHILIGHT"}
+{"i": 703, "es": "CARTA SECRETA"}
+{"i": 704, "es": "PIEDRA BLANCA"}
+{"i": 705, "es": "LAPISLÁZULI"}
+{"i": 706, "es": "LIBRO SAG. VIEJO"}
+{"i": 707, "es": "ROLLABOUTI"}
+{"i": 708, "es": "ESCAMA GRIMORIO"}
+{"i": 709, "es": "ESPADA GRIMORIO"}
+{"i": 710, "es": "CÁLIZ STOLLER"}
+{"i": 711, "es": "CAMINO OCASO"}
+{"i": 712, "es": "ROCA REDONDA"}
+{"i": 720, "es": "PÁGINA PERDIDA 2"}
+{"i": 728, "es": "TRUCHA MASU"}
+{"i": 729, "es": "CALAMAR"}
+{"i": 730, "es": "TAIMEN"}
+{"i": 731, "es": "SARDINA"}
+{"i": 732, "es": "SALVELINO"}
+{"i": 733, "es": "CACHO"}
+{"i": 734, "es": "PARGO BRILLANTE"}
+{"i": 735, "es": "BONITO"}
+{"i": 736, "es": "RODABALLO"}
+{"i": 737, "es": "CARASIO"}
+{"i": 738, "es": "SALMÓN"}
+{"i": 739, "es": "CABALLA"}
+{"i": 740, "es": "AGUJA"}
+{"i": 741, "es": "LUCIO"}
+{"i": 742, "es": "CALAMAR SOL"}
+{"i": 743, "es": "CAMARÓN"}
+{"i": 744, "es": "PARGO"}
+{"i": 745, "es": "PARGO AMOR"}
+{"i": 746, "es": "TRUCHA ARCOÍRIS"}
+{"i": 747, "es": "LENGUADO"}
+{"i": 748, "es": "PEZ GLOBO"}
+{"i": 749, "es": "SERIOLA"}
+{"i": 750, "es": "CARPA CRUCIAN"}
+{"i": 751, "es": "ATÚN"}
+{"i": 752, "es": "GIRELA"}
+{"i": 753, "es": "LENG. OTOÑO"}
+{"i": 754, "es": "SALMÓN CEREZO"}
+{"i": 755, "es": "CALAMAR LÁMPARA"}
+{"i": 756, "es": "LANGOSTA"}
+{"i": 757, "es": "ESPERLANO"}
+{"i": 758, "es": "LATA"}
+{"i": 759, "es": "BOTA"}
+{"i": 760, "es": "ROCA"}
+{"i": 761, "es": "RAMA"}
+{"i": 762, "es": "MADERA"}

@@ -1,0 +1,500 @@
+{"i": 0, "es": "Uf, creo que ayer trabajé un poco\ndemasiado. Ay."}
+{"i": 3, "es": "¡Pesqué ＠アイテム０＠ de ＠数字０＠ cm!"}
+{"i": 6, "es": "Vaya...\nSolo es ＠アイテム０＠..."}
+{"i": 7, "es": "Qué lástima...\nSolo era ＠アイテム０＠..."}
+{"i": 8, "es": "Ay, no...\nSolo era ＠アイテム０＠..."}
+{"i": 9, "es": "¿＠アイテム０＠? Qué fastidio."}
+{"i": 11, "es": "Oh, ＠アイテム０＠.\nQué fastidio."}
+{"i": 12, "es": "¿＠アイテム０＠? ¿Cómo\ndemonios lo pesqué?"}
+{"i": 13, "es": "Oh, ¿＠アイテム０＠? ¿Cómo se\nenganchó eso?"}
+{"i": 14, "es": "Qué rayos, es ＠アイテム０＠.\n¿Cómo habrá acabado ahí...?"}
+{"i": 15, "es": "Ea, ahí tienes. Qué buen\nmonstruo."}
+{"i": 16, "es": "¡Lo logré! ¡Atrapé un monstruo!"}
+{"i": 18, "es": "Veamos...\nMe tomó ＠数字８＠ minutos domar\nun monstruo..."}
+{"i": 19, "es": "Veamos...\n¡Caramba! ¿Tardé ＠数字８＠ en domar\nun monstruo?"}
+{"i": 20, "es": "¡Bien! ¡Será mejor que vuelva\ncon Herman cuanto antes!"}
+{"i": 21, "es": "Veamos, la hora es...\ny ＠数字８＠."}
+{"i": 22, "es": "Veamos, la hora es...\n＠数字９＠:＠数字８＠."}
+{"i": 23, "es": "¡Bien!\nMejor vuelvo rápido."}
+{"i": 24, "es": "Veamos, la hora es...\n＠数字８＠ minutos pasadas."}
+{"i": 26, "es": "¡Muy bien!\n¡Me hice amigo de un monstruo!\nMejor vuelvo rápido."}
+{"i": 27, "es": "Llevar a ＠会話モンスター＠ contigo."}
+{"i": 28, "es": "Devolverlo al Bosque de los Comienzos."}
+{"i": 29, "es": "Nada."}
+{"i": 31, "es": "Que ayude con la cosecha."}
+{"i": 34, "es": "Quitarle el trabajo de cosecha."}
+{"i": 36, "es": "¿Quieres que te ayude con la\ncosecha?"}
+{"i": 40, "es": "Que ＠会話モンスター＠ ayude."}
+{"i": 41, "es": "No puedo asignar más monstruos\na ese trabajo."}
+{"i": 45, "es": "Que ayude con la tala."}
+{"i": 48, "es": "Quitarle el trabajo de tala."}
+{"i": 50, "es": "¿Quieres que te ayude con la\ntala?"}
+{"i": 53, "es": "Olvídalo."}
+{"i": 59, "es": "Que ayude con el riego."}
+{"i": 62, "es": "Quitarle el trabajo de riego."}
+{"i": 64, "es": "¿Quieres que te ayude con el\nriego?"}
+{"i": 73, "es": "Que ayude a romper piedras."}
+{"i": 76, "es": "Quitarle el trabajo de romper\npiedras."}
+{"i": 78, "es": "¿Quieres que te ayude a romper\npiedras?"}
+{"i": 86, "es": "Hola, ＠会話モンスター＠.\nHoy te ves muy bien."}
+{"i": 87, "es": "¿Cómo te va, ＠会話モンスター＠?\nHoy te ves muy bien."}
+{"i": 89, "es": "¿Qué te pasa, ＠会話モンスター＠?\nNo pareces el de siempre."}
+{"i": 92, "es": "＠会話モンスター＠ es adorable."}
+{"i": 93, "es": "＠会話モンスター＠ es muy adorable."}
+{"i": 94, "es": "＠会話モンスター＠ es tan adorable."}
+{"i": 95, "es": "La fuerza de este monstruo parece\nser ＠数字９＠."}
+{"i": 96, "es": "A ver..."}
+{"i": 97, "es": "La fuerza de este monstruo es ＠数字９＠."}
+{"i": 98, "es": "Muy bien..."}
+{"i": 100, "es": "Muy bien, pues..."}
+{"i": 101, "es": "Me quedo con este monstruo."}
+{"i": 102, "es": "Me quedo con otro monstruo."}
+{"i": 103, "es": "Ya me hago una idea de su fuerza.\nLo devolveré al granero."}
+{"i": 107, "es": "Devolverlo al granero."}
+{"i": 108, "es": "Vuelve al granero, ¿sí?"}
+{"i": 109, "es": "Es hora de volver al granero."}
+{"i": 110, "es": "Regresa al granero, ¿de acuerdo?"}
+{"i": 116, "es": "Muy bien, pues..."}
+{"i": 124, "es": "Subirse a su lomo."}
+{"i": 128, "es": "＠会話モンスター＠ está ayudando con\nla cosecha ahora mismo."}
+{"i": 131, "es": "＠会話モンスター＠ está ayudando con\nla tala ahora mismo."}
+{"i": 134, "es": "＠会話モンスター＠ está ayudando con\nel riego ahora mismo."}
+{"i": 137, "es": "＠会話モンスター＠ está ayudando a\nromper piedras ahora mismo."}
+{"i": 140, "es": "Seguir así."}
+{"i": 141, "es": "Dejar descansar a ＠会話モンスター＠."}
+{"i": 142, "es": "Has trabajado muchísimo.\nQuizá sea hora de un descanso."}
+{"i": 145, "es": "Que siga un poco más."}
+{"i": 146, "es": "Dejar descansar al monstruo."}
+{"i": 147, "es": "Gracias por toda tu ayuda."}
+{"i": 150, "es": "Muchas gracias, ＠アルス＠＠.\nEstoy orgulloso de ti."}
+{"i": 151, "es": "¡Me alegra haber ayudado!"}
+{"i": 153, "es": "Quiero darte esto a cambio."}
+{"i": 154, "es": "¡Recibiste: ＠アイテム９＠!"}
+{"i": 155, "es": "¡Guau! ¡Gracias, papá!"}
+{"i": 157, "es": "¡Buenos días, ＠アルス＠＠!"}
+{"i": 158, "es": "¡Buenos días, papá!"}
+{"i": 160, "es": "Hola, ＠アルス＠＠."}
+{"i": 161, "es": "Hola, papá."}
+{"i": 163, "es": "¿No crees que ya casi es hora de\nacostarte, ＠アルス＠＠?"}
+{"i": 164, "es": "¡Ah, es verdad, perdón!"}
+{"i": 166, "es": "¡Feliz Año Nuevo, ＠アルス＠＠!\nEste año te portarás muy bien,\n¿verdad?"}
+{"i": 167, "es": "Hoy es la Fiesta de las Flores.\nA tu padre le encantan los cerezos\nen flor."}
+{"i": 168, "es": "Hoy es el Concurso de Comida.\n¿Vas a participar?"}
+{"i": 169, "es": "¡Lo lograste, ＠アルス＠＠!\nQué apetito tienes."}
+{"i": 170, "es": "Qué lástima, ＠アルス＠＠.\nSiempre habrá otra vez."}
+{"i": 171, "es": "¡Hoy empieza la temporada de baño!\nTen cuidado cuando juegues en\nel agua, ¿de acuerdo?"}
+{"i": 172, "es": "Hoy es el Concurso de Doma.\n¿Piensas participar?"}
+{"i": 173, "es": "¡Buen trabajo, ＠アルス＠＠!\nA tu edad, este concurso me\nencantaba."}
+{"i": 174, "es": "Lamento que no ganaras.\nAprovecha para aprender\nalgo de esto."}
+{"i": 175, "es": "Hoy es la Fiesta del Baile.\n¿Vas a invitar a alguien, ＠アルス＠＠?"}
+{"i": 176, "es": "Hoy es el Concurso de Cocina.\n¡Estoy ansioso por ver qué\nprepararás!"}
+{"i": 177, "es": "¡Ganaste, ＠アルス＠＠! ¡Qué bien!"}
+{"i": 178, "es": "Siento que perdieras, ＠アルス＠＠.\nMe encanta tu cocina."}
+{"i": 179, "es": "Hoy es el Concurso de Aventura.\n¿Vas a participar?"}
+{"i": 180, "es": "¡Felicidades, ＠アルス＠＠!\nSabía que ganarías."}
+{"i": 181, "es": "Debes de estar decepcionado.\nAl menos no te heriste."}
+{"i": 182, "es": "Hoy es la Fiesta de la Cosecha.\nEs hora de reunirnos todos y dar\ngracias por lo que tenemos."}
+{"i": 183, "es": "Hoy es el Concurso de Monstruos.\n¿Qué clase de monstruos te gustan,\n＠アルス＠＠?"}
+{"i": 184, "es": "¡Siempre supe que se te daban bien\nlos monstruos, ＠アルス＠＠!"}
+{"i": 185, "es": "¿Perdiste? Para mí siempre\nserás un campeón."}
+{"i": 186, "es": "Hoy es la Fiesta de las Estrellas.\n¿Vas a invitar a alguien,\n＠アルス＠＠?"}
+{"i": 187, "es": "Aunque quizá sea muy tarde\npara alguien de tu edad."}
+{"i": 188, "es": "Hoy es el Concurso de Minería.\n¿Vas a participar, ＠アルス＠＠?"}
+{"i": 189, "es": "No me sorprende que ganaras,\n＠アルス＠＠. ¡Es cosa de familia!"}
+{"i": 190, "es": "Para mí siempre serás el número\nuno, hijo."}
+{"i": 191, "es": "Hoy es el último día del año.\nTe deseo un feliz Año Nuevo,\n＠アルス＠＠."}
+{"i": 192, "es": "La primavera es una estación\nbonita, ¿no? De mis favoritas."}
+{"i": 193, "es": "¿Estudias todos los días?\nEstudiar es muy importante."}
+{"i": 194, "es": "Disfruto cada oportunidad que\ntenemos de hablar, ＠アルス＠＠."}
+{"i": 195, "es": "Cuando pienso en el verano, me\nimagino el mar. La brisa marina\nes tan agradable con el calor."}
+{"i": 196, "es": "Puede que yo construyera la escuela,\npero gracias a ti ha crecido\ntanto, ＠アルス＠＠."}
+{"i": 197, "es": "¿Has hecho nuevos amigos\núltimamente, ＠アルス＠＠?"}
+{"i": 198, "es": "Me gusta esta época del año.\nHay mucho buen comer."}
+{"i": 199, "es": "¡Adoro el otoño! Todo nuestro\ntrabajo da frutos en esta época...\n¡y nunca mejor dicho!"}
+{"i": 200, "es": "Me gustaría que tú, mamá y yo\nnos fuéramos de vacaciones\nalgún día."}
+{"i": 201, "es": "¡Basta mirar a tu alrededor para\nsaber que llegó el invierno!"}
+{"i": 202, "es": "Cuidado con resfriarte con este\nclima, ＠アルス＠＠."}
+{"i": 203, "es": "Ha sido un año muy movido,\n¿verdad? Solo agradezco\ntenerte, ＠アルス＠＠."}
+{"i": 204, "es": "¡Oh! ¿Lo encontraste? ¡Nada mal,\nchico! Nada mal. ¡Empiezas a\ncaerme bien! ¡Ga ha ha!"}
+{"i": 205, "es": "Una promesa es una promesa.\nToma."}
+{"i": 206, "es": "¡Recibiste ＠数字９＠G!"}
+{"i": 207, "es": "A Tanya le gustaban.\n¿Es para mí?"}
+{"i": 208, "es": "¡Gracias! ¡Me encantan!"}
+{"i": 209, "es": "¡Agh...! ¡Es lo único que no\nsoporto!"}
+{"i": 212, "es": "¿Es para beber? Bueno, entonces..."}
+{"i": 213, "es": "Presiento que tú y yo vamos a ser\nbuenos amigos."}
+{"i": 216, "es": "Me encantan, pero preferiría\nrecibir uno en mi cumpleaños."}
+{"i": 217, "es": "¡Gracias! ¿Cómo supiste que hoy es\nmi cumpleaños? ¡＠アイテム９＠...\nes genial!"}
+{"i": 218, "es": "No quiero sonar desagradecido,\npero no deberías darme tanto\nen mi cumpleaños."}
+{"i": 222, "es": "No puedo dar esto."}
+{"i": 225, "es": "Bueno, no lo rechazaré, pero\nno diré que me haga feliz."}
+{"i": 230, "es": "¡Vine a charlar!"}
+{"i": 231, "es": "¡Vine a comprar!"}
+{"i": 232, "es": "Nada..."}
+{"i": 233, "es": "Antes de comprar nada, hay algo\nque tengo que decirte."}
+{"i": 234, "es": "En la pantalla de compra, a la\nizquierda está tu mochila, y a la\nderecha lo que se vende."}
+{"i": 235, "es": "Si quieres comprar algo, solo tienes\nque pasarlo a tu mochila, con el\nBotón A o con el lápiz táctil."}
+{"i": 236, "es": "Igualmente, si quieres vender algo,\npásalo de tu mochila al lado\nde la tienda."}
+{"i": 237, "es": "Muchas cosas vienen en grupos de 9.\nSi no necesitas tantas, marca el\nobjeto y pulsa dos veces el Botón A\no tócalo dos veces con el lápiz."}
+{"i": 238, "es": "Así podrás separarlo."}
+{"i": 239, "es": "Mantén pulsado el Botón A para\nelegir una cantidad concreta.\n¡Pero no puedes elegir más\nde 9!"}
+{"i": 240, "es": "¿Lo entendiste todo?"}
+{"i": 241, "es": "¡Sí!"}
+{"i": 242, "es": "Eh, ¿podrías explicarlo otra vez?"}
+{"i": 243, "es": "¡Bienvenido, amigo! ¡Tenemos todo\nlo que necesitas!"}
+{"i": 244, "es": "Oferta de primavera"}
+{"i": 245, "es": "Oferta de verano"}
+{"i": 246, "es": "Oferta de otoño"}
+{"i": 247, "es": "Oferta de invierno"}
+{"i": 248, "es": "Vuelve pronto, ¿eh?"}
+{"i": 249, "es": "¡Mira las ofertas en nuestras\nsemillas de primavera!"}
+{"i": 250, "es": "¡Un hombre necesita semillas para\nel verano! ¡Y no solo una o dos!\n¡No seas tímido, compra algunas!"}
+{"i": 251, "es": "El hermoso otoño, cuando todo ese\ntrabajo da frutos. ¡Sé un hombre y\ncompra más semillas! ¡Que el dinero\nno sea un obstáculo!"}
+{"i": 252, "es": "Sé que en invierno no se puede\nplantar en tu granja, ¡pero hay otros\ncampos donde plantar! ¡Más bien\ndeberías comprar más semillas ahora!"}
+{"i": 253, "es": "Siempre me quedo dormido en\nprimavera. ¡Ga ha ha!"}
+{"i": 254, "es": "No soporto el calor del verano.\nSobre todo cuando intento dormir\npor la noche."}
+{"i": 255, "es": "El otoño es buena época para\nendurecerse. Hago 1.000 flexiones\nal levantarme y justo antes de\nirme a la cama."}
+{"i": 256, "es": "Mana siempre se queja de que en\ninvierno tiene frío, ¡pero yo no\nsiento el frío ni un poquito! ¡Ga ha ha!"}
+{"i": 257, "es": "A veces es agradable dar un paseo\npor el parque."}
+{"i": 258, "es": "¡En verano me dan ganas de tirarme\nen la fuente! ¡Ga ha ha ha!"}
+{"i": 259, "es": "Siempre me siento un poco solo\nen esta época del año."}
+{"i": 260, "es": "Cuando era niño, siempre hacíamos\nbatallas de bolas de nieve cada vez\nque nevaba."}
+{"i": 261, "es": "Hola, ＠カイル＠＠.\n¿Qué necesitas en la clínica?"}
+{"i": 262, "es": "¡No hay nada como una buena copa\nen buena compañía! ¡Ga ha ha!"}
+{"i": 263, "es": "Oye, ¿de dónde sacaste eso,\npor cierto?"}
+{"i": 264, "es": "¿Has estado asaltando mi nevera,\nDouglas?"}
+{"i": 265, "es": "Esta clínica es de los pocos lugares\nque se mantienen agradablemente\nfrescos en verano."}
+{"i": 266, "es": "Si no tienes nada que hacer aquí,\n¿te importaría pasar el rato en otra\nparte? Esto es una clínica."}
+{"i": 267, "es": "¡Ja! No creo que aprecie tu\ncompañía, Douglas. ¡Ga ha ha!"}
+{"i": 268, "es": "Lo mismo va por ti, Gordon."}
+{"i": 269, "es": "Oye, Natalie, dicen que mucha gente\nacaba aquí en otoño por comer\ndemasiado."}
+{"i": 270, "es": "Solo Herman. *suspiro*"}
+{"i": 271, "es": "¡Mi estómago es de acero!\nNo te preocupes por mí."}
+{"i": 272, "es": "No me imagino a ustedes dos\nterminando aquí."}
+{"i": 273, "es": "Mucha gente se lastima en invierno.\nAsegúrense de estirar y calentar\nbien los músculos antes de empezar\ncualquier trabajo duro."}
+{"i": 274, "es": "Es lo primero sensato que te oigo\ndecir en mucho tiempo, Douglas."}
+{"i": 275, "es": "¿Comiste algo que te cayó mal?"}
+{"i": 276, "es": "Te lo digo, no hay nada como un\nbuen baño."}
+{"i": 277, "es": "Los baños son geniales en verano.\n¡Y tomar algo en la clínica de\nNatalie al salir es todavía mejor!"}
+{"i": 278, "es": "¡Los baños son fantásticos en otoño!\nSi algún día abro otro negocio,\nseguro que será unos baños."}
+{"i": 279, "es": "¡Los baños son lo mejor en invierno!\nLo único malo es que hay que\ntomarlos bajo techo."}
+{"i": 280, "es": "Me gusta venir a la iglesia de\nvez en cuando."}
+{"i": 281, "es": "Gordon siempre se da aires con sus\nsermones. Pero no siempre fue tan\nsanto. ¡Si hasta se metía en todo tipo\nde líos en su día!"}
+{"i": 282, "es": "¡No empieces a difundir rumores\nentre los niños, Douglas!"}
+{"i": 283, "es": "¿Rumores? ¡Es la verdad! ¡Ga ha ha!"}
+{"i": 284, "es": "Jamás me verás escuchando un\ndichoso sermón en verano."}
+{"i": 285, "es": "La gente viene a escuchar con\ncualquier clima porque mis sermones\nson excelentes."}
+{"i": 286, "es": "Bah, uno de los misterios de la\nvida, supongo."}
+{"i": 287, "es": "Si tienes que oír uno de los sermones\nde Gordon, supongo que el otoño\nno es mal momento."}
+{"i": 288, "es": "La fe no debería ser estacional.\nEl alma necesita alimento sea\ncual sea la estación."}
+{"i": 289, "es": "El clima habrá cambiado, pero veo\nque tus sermones nunca paran."}
+{"i": 290, "es": "De eso trata la fe."}
+{"i": 291, "es": "¡A trabajar, chico!"}
+{"i": 292, "es": "Esta es mi granja. Nadie la usa\nahora, así que si te animas,\nadelante, chico."}
+{"i": 293, "es": "Viniste a verme, ¿eh?"}
+{"i": 294, "es": "Sí."}
+{"i": 295, "es": "¿Tienes algo que decirme?"}
+{"i": 296, "es": "Sí. Quiero... quiero casarme con Mana."}
+{"i": 297, "es": "¿La quieres?"}
+{"i": 299, "es": "¿Cuántas veces te lo he dicho ya?\nMientras yo camine sobre esta tierra,\n¡nadie se casa con mi Mana!"}
+{"i": 300, "es": "D-De acuerdo..."}
+{"i": 301, "es": "Ahora, si me lo preguntas sabiendo\neso... solo puede significar..."}
+{"i": 302, "es": "¿¡Me estás diciendo que vienes a\nmatarme, chico!?"}
+{"i": 303, "es": "¡No, claro que no!"}
+{"i": 304, "es": "¿Claro que no? Un hombre debe\nproteger a su mujer. ¡Si no me vences,\npuedes olvidarte de casarte con Mana!"}
+{"i": 305, "es": "¡Vamos, ＠カイル＠＠! ¡Tú y yo!"}
+{"i": 306, "es": "N-No voy a pelear contigo..."}
+{"i": 307, "es": "¡Ese no es un orco normal!\n¡Es enorme!"}
+{"i": 308, "es": "¡Atrás, Douglas!"}
+{"i": 309, "es": "¡No tienes ninguna oportunidad\ncontra esa cosa!"}
+{"i": 310, "es": "¡Tranquilo, yo me encargo!"}
+{"i": 311, "es": "Bueno, de acuerdo, chico. ¡Dalo todo!"}
+{"i": 312, "es": "¿Seguro que estarás bien,\n＠カイル＠＠?"}
+{"i": 313, "es": "＠カイル＠＠..."}
+{"i": 314, "es": "¿Estás bien, Douglas?"}
+{"i": 315, "es": "Es la primera vez que te veo pelear...\nNada mal, chico. Nada mal."}
+{"i": 316, "es": "Gracias..."}
+{"i": 317, "es": "Serás un buen marido para Mana."}
+{"i": 318, "es": "G-Gracias."}
+{"i": 319, "es": "¡Pero no lo olvides! Si alguna vez\nle haces daño a mi Mana, ¡habrá\nmás que palabras entre nosotros,\nmuchacho!"}
+{"i": 320, "es": "¡Sí, señor!"}
+{"i": 321, "es": "Toma, quiero que tengas esto.\nEs un anillo. Siempre pensé dárselo\nal hombre que se casara con Mana."}
+{"i": 323, "es": "Gracias."}
+{"i": 324, "es": "Prométeme que harás feliz a Mana,\n＠カイル＠＠."}
+{"i": 325, "es": "Yo... lo prometo."}
+{"i": 326, "es": "Bien."}
+{"i": 327, "es": "Tu mochila está llena.\nAsí no te lo puedo dar."}
+{"i": 328, "es": "Cuida bien de Mana."}
+{"i": 329, "es": "Buenas."}
+{"i": 330, "es": "Buenos días, Douglas."}
+{"i": 331, "es": "¡Hola, chico!"}
+{"i": 332, "es": "Hola, Douglas."}
+{"i": 333, "es": "Buenas tardes."}
+{"i": 334, "es": "Buenas tardes, Douglas."}
+{"i": 335, "es": "¡Buenas!"}
+{"i": 337, "es": "¡Hola!"}
+{"i": 339, "es": "¡Buenas tardes!"}
+{"i": 341, "es": "Buenas, chico."}
+{"i": 343, "es": "Hola, chico."}
+{"i": 345, "es": "Buenas tardes, chico."}
+{"i": 347, "es": "¡Buenas, chico! ¿Cómo andas?"}
+{"i": 348, "es": "Buenos días, Douglas.\nEstoy bien, gracias."}
+{"i": 349, "es": "¡Hola, chico! ¿Cómo andas?"}
+{"i": 350, "es": "Hola, Douglas.\nEstoy bien, gracias."}
+{"i": 351, "es": "¡Buenas tardes, chico! ¿Cómo andas?"}
+{"i": 352, "es": "Buenas tardes, Douglas.\nEstoy bien, gracias."}
+{"i": 353, "es": "¡Buenas, ＠カイル＠＠!\nCada día te ves más hombre."}
+{"i": 355, "es": "¡Hola, chico!\nCada día te ves más hombre."}
+{"i": 357, "es": "¡Buenas tardes, ＠カイル＠＠!\nCada día te ves más hombre."}
+{"i": 359, "es": "Buenas, ＠アルス＠＠."}
+{"i": 360, "es": "Hola, ＠アルス＠＠."}
+{"i": 361, "es": "Se hace tarde. ¡No hagas que tu\nmadre se preocupe por ti!"}
+{"i": 362, "es": "¡Feliz Año Nuevo, chico!\n¡Espero que estés listo!"}
+{"i": 363, "es": "¡Feliz Año Nuevo, ＠アルス＠＠!\n¡Espero que estés listo!"}
+{"i": 364, "es": "Ahora que lo pienso, esta es la\nestación en que nos conocimos,\n¿verdad?"}
+{"i": 365, "es": "¿Te gustan los cerezos en flor,\n＠アルス＠＠? A tu padre le gustaban."}
+{"i": 366, "es": "Hoy es el Concurso de Comida.\n¿Vas a participar, ＠カイル＠＠?\n¡No pienso ser blando contigo!"}
+{"i": 367, "es": "Hoy es el Concurso de Comida.\n¿Vas a participar, ＠アルス＠＠?"}
+{"i": 368, "es": "¡Rayos!\n¡No puedo creer que me ganaras,\n＠カイル＠＠! ¡Lo recordaré el año que viene!"}
+{"i": 370, "es": "¡Ja ja ja! ¿Alguien dudaba del\nresultado? Soy el número uno\ncuando se trata de comer."}
+{"i": 371, "es": "¡Rayos! ¡No puedo creer que perdiera\ncontra Gordon! Nunca lo superaré."}
+{"i": 372, "es": "¿Perdiste, eh?\nRecuerda esforzarte más el año\nque viene, chico."}
+{"i": 373, "es": "¿Perdiste, eh? Que seas un niño no\nsignifica que no debas darlo todo\nen estas cosas."}
+{"i": 374, "es": "¡Empieza la temporada de baño!\n¡Qué ganas de ponerme el bañador\ny lucir los músculos! Las chicas\nse vuelven locas."}
+{"i": 375, "es": "Todo niño debería jugar en el agua\nen verano. ¡Sal ahí y diviértete!"}
+{"i": 376, "es": "Hoy es el Concurso de Doma.\n¿Vas a participar, chico?"}
+{"i": 377, "es": "Hoy es el Concurso de Doma.\n¿Vas a participar, ＠アルス＠＠?"}
+{"i": 378, "es": "¡Nada mal, nada mal!\n¡Eres más duro de lo que pareces!"}
+{"i": 379, "es": "¡Bien hecho, ＠アルス＠＠!"}
+{"i": 380, "es": "¿Perdiste, eh?\nAprende de ello. Que te haga más fuerte."}
+{"i": 381, "es": "¿Perdiste, eh? Perder es un mal\nhábito para un niño. Hay que cortarlo\nde raíz o se te queda para siempre."}
+{"i": 382, "es": "Hoy es la Fiesta del Baile..."}
+{"i": 383, "es": "Que sepas que, si quieres invitar\na Mana a bailar, ¡primero tendrás\nque pasar por mí!"}
+{"i": 384, "es": "Eh... de acuerdo."}
+{"i": 385, "es": "Fiesta del Baile...\nUstedes son muy jóvenes para eso."}
+{"i": 386, "es": "Hoy es el Concurso de Pesca.\nNo me gusta pescar. No hacen\ncañas lo bastante resistentes para\nmis manazas de monstruo."}
+{"i": 387, "es": "Hoy es el Concurso de Cocina.\nSi empiezas a comer como un cerdo\nde niño, te arrepentirás de mayor."}
+{"i": 388, "es": "¿Conque ganaste?\nNo sabía que lo tuyo era la pesca."}
+{"i": 389, "es": "¿Ganaste, eh?\nNada mal para un chico."}
+{"i": 390, "es": "¿Perdiste, eh? Oye, si no le agarras\nla mano a la caña, quizá deberías\nprobar a pescarlos con las manos."}
+{"i": 391, "es": "¡Qué demonios, no necesitas saber\ncocinar! ¡Come las cosas crudas!"}
+{"i": 392, "es": "Hoy es el Concurso de Aventura.\n¡Todo hombre debe salir de aventura!\n¡Más te vale estar ahí!"}
+{"i": 393, "es": "Hoy es el Concurso de Aventura.\nIncluso los niños pueden participar,\n¡así que no te lo pierdas!"}
+{"i": 394, "es": "¡Bien hecho, chico! ¡Estoy\nimpresionado!"}
+{"i": 395, "es": "¿Perdiste, eh? Bueno, vuelve a\nintentarlo el año que viene."}
+{"i": 396, "es": "Nada mal, ＠アルス＠＠. Nada mal."}
+{"i": 398, "es": "Es la Fiesta de la Cosecha.\n¿Sacaste buenas verduras de mi\ncampo?"}
+{"i": 399, "es": "Es la Fiesta de la Cosecha.\nHasta ustedes los niños pueden\nayudar. Contamos contigo."}
+{"i": 400, "es": "Hoy es el Concurso de Monstruos.\nNo está mal un poco de eso de\nvez en cuando."}
+{"i": 402, "es": "Te llevas bien con esas cosas,\n¿verdad?"}
+{"i": 403, "es": "¿Ganó tu monstruo, eh?\nBuen trabajo, ＠アルス＠＠."}
+{"i": 404, "es": "La próxima vez tienes que implicarte\nmás. Dalo todo."}
+{"i": 405, "es": "Intenta no pensar en ello.\nSolo asegúrate de levantarte\ncuando te caigas."}
+{"i": 406, "es": "Hoy es la Fiesta de las Estrellas.\nNo debería tener que decirlo,\npero no esperes pasear a solas con\nmi Mana a altas horas de la noche."}
+{"i": 407, "es": "Los niños solo pueden ver estrellas\nfugaces cuando deberían estar\nen la cama."}
+{"i": 408, "es": "Hoy es el Concurso de Minería,\ndonde los hombres se enfrentan\narmados solo con un martillo."}
+{"i": 409, "es": "Así que es el Concurso de Minería,\n¿eh? ¿Tienes un martillo?"}
+{"i": 410, "es": "Nada mal, nada mal.\n¡La próxima vez te enseñaré yo\nmismo cómo se hace!"}
+{"i": 411, "es": "¿Perdiste, eh?\n¡Bueno, más suerte la próxima vez!"}
+{"i": 412, "es": "¿Ganaste, eh?\n¡Nada mal, ＠アルス＠＠!"}
+{"i": 413, "es": "Lo primero es fortalecer esos brazos.\nEso es la clave."}
+{"i": 414, "es": "Bueno, hoy termina otro año.\n¡El año que viene hay que\nendurecerte aún más, chico!"}
+{"i": 415, "es": "Bueno, hoy termina otro año.\nAsegúrate de seguir estudiando,\n＠アルス＠＠."}
+{"i": 416, "es": "¿Echaste un vistazo al tablón\nde anuncios?"}
+{"i": 417, "es": "Quiero que me traigas ＠アイテム９＠\nde ＠マップ９＠.\nTanya le ha echado el ojo."}
+{"i": 418, "es": "Te daré ＠数字９＠G a cambio."}
+{"i": 419, "es": "Búscame ＠アイテム９＠ en\n＠マップ９＠."}
+{"i": 420, "es": "Puedes llegar a\n＠マップ９＠\ndesde el norte del pueblo."}
+{"i": 421, "es": "¿Alguna novedad?\nSi encuentras ＠アイテム９＠,\nvuelve a verme."}
+{"i": 422, "es": "Para elegir un objeto que entregar,\npulsa a la vez el Botón L y el\nBotón A. ¡Todo hombre debe saber eso!"}
+{"i": 423, "es": "¡Creo que después de todo tienes\nlo que hace falta, chico!"}
+{"i": 424, "es": "¿Leíste el tablón de anuncios?\nYo... tuve una pequeña pelea\ncon Mana."}
+{"i": 425, "es": "¿En serio?"}
+{"i": 426, "es": "Le escribí una carta para disculparme.\n¿Podrías dársela de mi parte?"}
+{"i": 427, "es": "(¿Por qué no se la da él mismo?\nDouglas es un bobo cuando se trata\nde Mana.)"}
+{"i": 428, "es": "¿Lo harás por mí?"}
+{"i": 429, "es": "Claro, sin problema."}
+{"i": 431, "es": "Parece que tu mochila está llena.\nEntonces no puedo dártela."}
+{"i": 432, "es": "Dale ＠アイテム９＠ a Mana de mi parte.\nQuizá puedas ver cómo está."}
+{"i": 433, "es": "De acuerdo."}
+{"i": 434, "es": "Se la di."}
+{"i": 435, "es": "¿Cómo fue?\nNo... no estaba enojada ni nada,\n¿verdad?"}
+{"i": 436, "es": "No, para nada..."}
+{"i": 437, "es": "No... no dijo que se iba a escapar\ncon nadie, ¿verdad?"}
+{"i": 438, "es": "No, no dijo nada de fugarse ni..."}
+{"i": 439, "es": "¡Ooooh, lo sabía! ¡Lo sabía!\n¡La convenciste de fugarse contigo,\n¿verdad?!"}
+{"i": 440, "es": "¡Douglas, por favor! ¡Cálmate!"}
+{"i": 441, "es": "¡Nunca tendrás a mi Mana!\n¡Mientras yo respire!"}
+{"i": 442, "es": "No... no sé qué haría si\nalguna vez la perdiera..."}
+{"i": 443, "es": "Dijo que ya no está enojada."}
+{"i": 444, "es": "¿D-De verdad? ¿De verdad?\nNo... no me estás tomando\nel pelo, ¿verdad?"}
+{"i": 445, "es": "No, es la verdad."}
+{"i": 446, "es": "¡Caramba, qué bien!\n¡Gracias, chico! Me he sentido fatal\ndesde que peleamos."}
+{"i": 447, "es": "(Y yo que pensaba que me iba a\nmatar ahí mismo... Uf.)"}
+{"i": 448, "es": "Toma, quiero que tengas esto por\nayudarme. 100 troncos.\nDales buen uso."}
+{"i": 449, "es": "¡Recibiste 100 troncos!"}
+{"i": 450, "es": "Te debo una, chico.\nNo se me dan bien estas situaciones\ndelicadas. Gracias. De verdad."}
+{"i": 451, "es": "Debí imaginar que vendrías,\n＠カイル＠＠."}
+{"i": 452, "es": "¿Qué pasa? Sonaba serio."}
+{"i": 453, "es": "Pues, es sobre Mana.\nParece que le ha tomido cariño\na alguien."}
+{"i": 454, "es": "¿A-Ah, sí?"}
+{"i": 455, "es": "¿Quién crees que es?"}
+{"i": 456, "es": "¿Ray?"}
+{"i": 457, "es": "¿Jake?"}
+{"i": 458, "es": "¿Barrett?"}
+{"i": 459, "es": "¿Max?"}
+{"i": 460, "es": "¿Ray? Mmm... No lo creo."}
+{"i": 461, "es": "¿Jake? No creo que sea su tipo."}
+{"i": 462, "es": "¿Barrett? Bueno, a muchas chicas\nles van los chicos malos, pero\na Mana no."}
+{"i": 463, "es": "¿Max? Mana no es de las que\nandan tras el dinero."}
+{"i": 464, "es": "E-Entonces, en ese caso...\nsolo quedo yo, supongo...\nJe je."}
+{"i": 465, "es": "¡Oh, lo sabía! ¡Sabía que tenías\nque ser tú!"}
+{"i": 466, "es": "¡L-Lo siento!"}
+{"i": 467, "es": "(Espera, ¿por qué tengo que\ndisculparme?)"}
+{"i": 468, "es": "¡Nunca tendrás a mi Mana!\n¡Mientras yo respire!\n¡Jamás!"}
+{"i": 469, "es": "¡S-Sí, señor!"}
+{"i": 470, "es": "Bueno, ahora me siento mucho mejor.\nSupongo que hablar es la mejor\nmanera de desahogarse."}
+{"i": 471, "es": "E-Eso dicen, je je..."}
+{"i": 472, "es": "(Douglas es buena persona.\nSolo se descontrola un poco cuando\nse trata de Mana.)"}
+{"i": 473, "es": "Toma, quiero que tengas esto.\nEn realidad es bastante útil.\nA ver qué haces con ello."}
+{"i": 475, "es": "Vaya, parece que tu mochila\nestá llena."}
+{"i": 476, "es": "Gracias por escucharme, ＠カイル＠＠.\nAhora me siento mucho mejor."}
+{"i": 477, "es": "Espero que algún día Mana...\n¡Espera, qué estoy diciendo!\n¡Todavía es muy joven para eso!"}
+{"i": 478, "es": "¿Leíste el tablón de anuncios?"}
+{"i": 480, "es": "Encuéntrame en\n＠マップ９＠.\nAllí hablaremos."}
+{"i": 481, "es": "Eh, de acuerdo."}
+{"i": 482, "es": "Nos vemos en\n＠マップ９＠, ¿sí?"}
+{"i": 483, "es": "Mana..."}
+{"i": 484, "es": "Hola, ＠アルス＠＠. ¿Le llevarías\neste ＠アイテム９＠ a Ray de mi parte?"}
+{"i": 485, "es": "¡Claro!"}
+{"i": 487, "es": "¡Si lo haces, tengo una recompensa\nespecial para ti! ¡Muchas gracias!"}
+{"i": 488, "es": "Recibido: ＠アイテム９＠."}
+{"i": 489, "es": "Dale ese ＠アイテム９＠ a Ray,\n¿de acuerdo?"}
+{"i": 490, "es": "¡Veo que se lo diste! ¡Gracias!"}
+{"i": 491, "es": "Bueno, aquí está lo que te prometí."}
+{"i": 492, "es": "¡Recibiste: ＠アイテム８＠!"}
+{"i": 493, "es": "¡Dáselo a Mana cuando esté en la\nescuela y te arreglará uno de tus\nlibros de magia!"}
+{"i": 494, "es": "¡Gracias!"}
+{"i": 496, "es": "Vaya, parece que tu mochila está\nllena. Tendrás que deshacerte de\nalgo primero."}
+{"i": 497, "es": "¿Has notado algo raro en el pueblo,\nDouglas? Estoy patrullando ahora."}
+{"i": 498, "es": "¿Algo raro?\n¡No he visto nada!\n¡Mírate, patrullando y todo!"}
+{"i": 499, "es": "¡Hola, ＠カイル＠＠!\n¿Vienes a vaciar otra vez mi\ninventario?"}
+{"i": 500, "es": "Je. Eh, ahora no. Oye, ¿tienes\nalguna comida saludable?"}
+{"i": 501, "es": "Ah. ¿Comida, eh? A ver, comida,\ncomida..."}
+{"i": 502, "es": "Bueno, tengo ＠アイテム８＠ y\n＠アイテム９＠."}
+{"i": 503, "es": "Oh, bueno, quizá me lleve\n＠アイテム９＠."}
+{"i": 504, "es": "¿Qué? ¡Eres un hombre, muchacho!\n¿Para qué quieres ＠アイテム９＠?"}
+{"i": 505, "es": "¡Un hombre debe elegir ＠アイテム８＠!\n¡Están fritos y son deliciosos!"}
+{"i": 506, "es": "¡Con ＠アイテム９＠ nunca te pondrás\ngrande y fuerte! ¡Ga ha ha!"}
+{"i": 507, "es": "Oh, no, no es para mí."}
+{"i": 508, "es": "¡Te lo digo, quieres\n＠アイテム８＠!"}
+{"i": 509, "es": "Me llevo ＠アイテム８＠"}
+{"i": 510, "es": "Me llevo ＠アイテム９＠"}
+{"i": 511, "es": "¡Así se habla! Come esto todos los\ndías y serás grande y fuerte en\nnada de tiempo. ¡Ga ha ha!"}
+{"i": 512, "es": "Recibiste ＠アイテム８＠."}
+{"i": 513, "es": "(Vaya, Douglas sí que sabe cómo\nempujar una venta...)"}
+{"i": 514, "es": "¡Quiero ＠アイテム９＠!"}
+{"i": 515, "es": "¡Ga ha ha ha! ¡Eso es para\nmaricas! ¡Así nunca serás grande y\nfuerte!"}
+{"i": 516, "es": "¡Sé un hombre, muchacho!"}
+{"i": 517, "es": "(No es para mí, por todos los\ncielos...)"}
+{"i": 518, "es": "Toma, aquí tiene su ＠アイテム９＠,\nseñorita ＠カイル＠＠."}
+{"i": 519, "es": "Recibiste ＠アイテム９＠."}
+{"i": 521, "es": "Vaya, parece que tu mochila está\nllena. Tendrás que tirar algo primero."}
+{"i": 522, "es": "¿Qué será hoy?\n¡No seas tímido! ¡Ga ha ha ha!"}
+{"i": 523, "es": "¿Cuánto te puedo interesar hoy,\neh?"}
+{"i": 524, "es": "Buen intento, Douglas, pero\nno es por eso que vine."}
+{"i": 525, "es": "¡Ga ha ha ha!\n¡Debí imaginar que dirías eso!"}
+{"i": 526, "es": "¿Entonces a qué vienes?"}
+{"i": 527, "es": "En realidad, quería preguntarte\nalgo."}
+{"i": 528, "es": "Julia me dijo que te metiste en el\nbaño antes de que estuviera listo y\nte quemaste. ¿Por qué lo hiciste?"}
+{"i": 529, "es": "Ah, eso. Pues había estado trabajando\ny estaba sudado, y necesitaba\nrefrescarme ya mismo."}
+{"i": 530, "es": "Ya había agua en la bañera, así\nque me tiré de cabeza."}
+{"i": 531, "es": "No fue culpa de ella que el agua\nestuviera tan condenadamente caliente."}
+{"i": 532, "es": "Me metí antes de tiempo."}
+{"i": 533, "es": "Claro, me quemé un poco, pero\nno tengo a nadie a quien culpar\nsalvo a mí mismo."}
+{"i": 534, "es": "No puedo discutirlo...\nJulia parece preocupada.\n¿Ya estás bien?"}
+{"i": 535, "es": "¡Las quemaduras son parte de ser\nhombre! ¿Eso lo llamas dolor?\n¡Estaré bien! ¡Ga ha ha ha!"}
+{"i": 536, "es": "Ja ja, debí imaginar que dirías\neso, Douglas. Nada te afecta."}
+{"i": 537, "es": "¡Unas cuantas quemaduras de vez en\ncuando te endurecen! ¡Son buenas\npara ti!"}
+{"i": 538, "es": "Yo... discrepo..."}
+{"i": 539, "es": "Bueno, creo que me voy ya,\nDouglas. Gracias por todo."}
+{"i": 540, "es": "¡Más te vale venir a comprar\nalgo la próxima vez!"}
+{"i": 541, "es": "Parece que por fin llegó\nla primavera."}
+{"i": 542, "es": "Mañana es la Fiesta de las Flores.\nCuando florecen los cerezos,\nes hora de beber. ¡Ja ja ja!"}
+{"i": 543, "es": "¿Sentiste ese terremoto?\n¡Me sacó de la cama volando!"}
+{"i": 544, "es": "Mañana es el Concurso de Comida."}
+{"i": 545, "es": "Nadie me gana a beber, salvo ese\njugo de niñas que toma Herman."}
+{"i": 546, "es": "Mañana empieza la temporada de\nbaño. No pensarás echarle un\nvistazo a Mana en traje de baño,\n¿verdad?"}
+{"i": 547, "es": "Mañana es el Concurso de Doma.\nLos hombres deben saber cómo\ntratar a los monstruos."}
+{"i": 548, "es": "¡Cielos, otro terremoto!\n¿Qué demonios está pasando?"}
+{"i": 549, "es": "¡Calor, calor, calor! ¡Qué calor!\nAunque los veranos calurosos son\nbuenos para endurecerse."}
+{"i": 550, "es": "Dicen que mañana es la Fiesta del\nBaile. Ni se te ocurra bailar con\nMana, chico."}
+{"i": 551, "es": "Mañana es el Concurso de Pesca.\nPérdida de tiempo."}
+{"i": 552, "es": "Mañana es el Concurso de Aventura.\n\"Aventura...\" ¡Esa palabra me pone\nel corazón a mil!"}
+{"i": 553, "es": "Otro terremoto, ¿eh?\nEspero que no sea el comienzo de\nalgo grave."}
+{"i": 554, "es": "Mañana es la Fiesta de la Cosecha.\nTodos debemos dar gracias a la\nMadre Tierra por todo lo que hace."}
+{"i": 555, "es": "El otoño ya se ha instalado.\n¡Pero no creas que puedes aflojar\ncon la actividad física!"}
+{"i": 556, "es": "Mañana es el Concurso de Monstruos.\n¡Sal ahí y demuestra de qué estás\nhecho, chico!"}
+{"i": 557, "es": "Mañana es la Fiesta de las Estrellas.\nNo pensarás ir con Mana,\n¿verdad?"}
+{"i": 558, "es": "Ahora que llegó el invierno, ¡puedes\nsalir desnudo y endurecerte de\nverdad con este frío!"}
+{"i": 559, "es": "Mañana es el Concurso de Minería.\n¡Me encanta agarrar el martillo\ny salir a machacar esas rocas!"}
+{"i": 560, "es": "Bueno, otro terremoto.\nEmpiezo a preocuparme un poco.\n¿Qué crees que está pasando?"}
+{"i": 561, "es": "Otro año más a cuestas.\n¡Buena suerte el año que viene,\nchico! ¡Ga ha ha!"}
+{"i": 562, "es": "Es una época agradable,\n¿no crees, ＠アルス＠＠?"}
+{"i": 563, "es": "Los niños deben estar fuera\nen verano."}
+{"i": 564, "es": "¡Todo sabe tan bien en otoño!\n¡Ustedes los niños tienen que comer\npara crecer grandes y fuertes!"}
+{"i": 565, "es": "Siempre nos metíamos en batallas de\nbolas de nieve cuando era niño."}
+{"i": 566, "es": "¿Te gustan las cosas de Alvarna,\nchico?"}
+{"i": 567, "es": "¿Te gusta este lugar, chico?"}
+{"i": 568, "es": "Me encanta. A Mana también."}
+{"i": 569, "es": "Hay que tener cuidado cuando\nandas por el pueblo de noche.\nBueno, aquí no. Aquí no hay de qué\npreocuparse. ¡Ga ha ha!"}
+{"i": 570, "es": "A veces la comida de Mana no sabe\ntan bien, para serte sincero."}
+{"i": 571, "es": "Pero siempre me termino hasta\nel último bocado."}
+{"i": 572, "es": "El almuerzo de ayer estaba\nbuenísimo, la verdad."}
+{"i": 573, "es": "La cena de ayer estuvo bastante\nbuena. Siempre me como todo lo que\nMana pone en la mesa, eso sí."}
+{"i": 574, "es": "Me gusta ＠アイテム０＠, chico.\nEs un tipo de pez.\n¡Avísame si alguna vez pescas uno!"}
+{"i": 575, "es": "Me gusta ＠アイテム０＠, chico.\nNo lo olvides, ¿eh?"}
+{"i": 576, "es": "Me gusta ＠アイテム０＠, chico.\nIndirecta, indirecta."}
+{"i": 577, "es": "¿Ya has hecho amigos, chico?"}
+{"i": 578, "es": "Suelo pasar el rato bebiendo en casa\nde Natalie. A veces vienen también\nGordon y Tanya."}
+{"i": 579, "es": "No puedo creer que Gordon beba\nsiendo sacerdote. ¡Qué risa!\n¡Ga ha ha!"}
+{"i": 581, "es": "Suelo pasar el rato bebiendo en casa\nde Natalie. A veces vienen también\nGordon y Tanya."}
+{"i": 582, "es": "Sé que lo de Natalie no es un bar.\nEs una clínica. ¿Por qué nadie\nabre un bar por aquí?"}
+{"i": 585, "es": "A Tanya le encantan las espadas.\nLe gusta girarlas mientras bebe."}
+{"i": 586, "es": "Se podría decir que es mi otra\nseñorita especial. ¡Ga ha ha!"}
+{"i": 587, "es": "Norad es donde apareció la humanidad.\n¿Alguien te lo había dicho antes,\nchico?"}
+{"i": 588, "es": "¿Quieres saber un dato curioso?\nNorad es la cuna de la humanidad."}
+{"i": 589, "es": "Cada día se aprende algo,\n¿eh, chico?"}
+{"i": 590, "es": "¿Sabías que este pueblo está en el\nlímite de Norad?"}
+{"i": 591, "es": "Estás muy animado para esta hora.\n¿Pasó algo?"}
+{"i": 592, "es": "Mientras esté con Mana, siempre\nestoy animado. ¡Ga ha ha!"}
+{"i": 593, "es": "¿Qué te tiene tan emocionado,\nchico? ¿Pasó algo?"}
+{"i": 594, "es": "Mana siempre me hace la vida\nemocionante. ¡Ga ha ha!"}
+{"i": 595, "es": "No deberías andar por ahí de noche,\nchico."}
+{"i": 596, "es": "No estarás pensando en invitar a\nMana tan tarde, ¿verdad?"}
+{"i": 597, "es": "N-No, yo nunca haría algo así."}
+{"i": 599, "es": "Te diré algo bueno, chico.\n＠アイテム０＠ es\nuno de mis favoritos."}
+{"i": 602, "es": "Últimamente Mana quiere ropa\nde todo tipo."}
+{"i": 603, "es": "Yo creo que le queda mejor lo que\nya tiene puesto."}
+{"i": 604, "es": "Mana no lee más que revistas de\nmoda estos días."}
+{"i": 605, "es": "¿Qué tiene de interesante eso?\n¿Alguna idea, chico?"}
+{"i": 606, "es": "N-No, la verdad es que no..."}
+{"i": 607, "es": "Será la edad, pero en lo único que\npiensa Mana ahora es en la moda."}
+{"i": 608, "es": "¿Tú eres igual, chico?"}
+{"i": 609, "es": "N-No, no me interesa mucho\neso."}
+{"i": 610, "es": "Corre el rumor de que un fantasma\naparece frente a la clínica\nen mitad de la noche."}
+{"i": 611, "es": "¡Ahora es de mañana! ¡Ga ha ha!"}
+{"i": 612, "es": "Corre el rumor de que un fantasma\naparece frente a la clínica\nen mitad de la noche."}
+{"i": 613, "es": "Esas historias suelen ser puras\npatrañas."}
+{"i": 615, "es": "Nunca he visto nada así, pero\nclaro, siempre estoy bebiendo allí."}
+{"i": 616, "es": "Odio ＠アイテム０＠, chico.\nIntenta recordarlo."}
+{"i": 617, "es": "Hay pocas cosas que no me gusten,\npero ＠アイテム０＠ es una de ellas.\nIntenta recordarlo, chico."}
+{"i": 618, "es": "Parece que ya se puso el sol.\nPor cierto, odio ＠アイテム０＠,\nchico. Que lo sepas."}
+{"i": 619, "es": "Qué buena mañana.\nOye, ¿te dije que mi cumpleaños es\nel 2 de primavera, chico?"}
+{"i": 620, "es": "Uf, qué hambre tengo.\nOye, ¿te dije que mi cumpleaños es\nel 2 de primavera, chico?"}
+{"i": 621, "es": "Bueno, ya casi es hora de dormir.\nOye, ¿te dije que mi cumpleaños es\nel 2 de primavera, chico?"}
+{"i": 622, "es": "Te has adaptado muy bien aquí,\n¿verdad, ＠カイル＠＠?"}
+{"i": 623, "es": "Te has adaptado muy bien aquí,\n¿verdad, ＠カイル＠＠?\nSigue así, chico."}
+{"i": 625, "es": "Eres más duro de lo que pensaba,\nchico. Has trabajado mucho ahí\nfuera. ¡Ga ha ha!"}
+{"i": 626, "es": "Qué gusto verte aquí de día,\n＠カイル＠＠."}
+{"i": 627, "es": "¿Cómo va el trabajo? Es duro\ncuando el sol aprieta, ¿eh?"}

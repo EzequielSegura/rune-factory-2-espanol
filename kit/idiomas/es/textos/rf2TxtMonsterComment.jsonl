@@ -1,0 +1,78 @@
+{"i": 0, "es": "Poco listo, pero curioso y activo.\nPuede visitar el pueblo por curiosidad.\n[Hab.] Ataque Seguido [Atrib.] Tierra"}
+{"i": 1, "es": "Muy cauteloso, vive en lo profundo\ndel bosque. Territorial y agresivo.\n[Hab.] Ataque Seguido [Atrib.] Tierra"}
+{"i": 2, "es": "De personalidad tranquila y relajada.\nSolo tiene una velocidad: lenta.\n[Hab.] Ataque Rápido [Atrib.] Tierra"}
+{"i": 3, "es": "Cazador del bosque. Muy pocas\ncriaturas esquivan su flecha.\n[Hab.] Ataque Rápido [Atrib.] Tierra"}
+{"i": 4, "es": "Monstruitos astutos que atacan\nsigilosamente por la espalda.\n[Hab.] Puñalada [Atrib.] Fuego"}
+{"i": 5, "es": "Una cara que asustaría hasta a un\ndiablo. Es simplemente aterrador.\n[Hab.] Puñalada [Atrib.] Fuego"}
+{"i": 6, "es": "Le falta serenidad y suele dejar\ncaer sus flechas por todas partes.\n[Hab.] Ataque Rápido [Atrib.] Fuego"}
+{"i": 7, "es": "Puntería inigualable. Nunca deja\nque su objetivo escape.\n[Hab.] Ataque Rápido [Atrib.] Fuego"}
+{"i": 8, "es": "Un monstruo enorme con un hacha\nenorme, pero muy grande para sutilezas.\n[Hab.] Embestida [Atrib.] Oscuridad"}
+{"i": 9, "es": "La fuerza de embestida de su enorme\ncuerpo podría arrancar un árbol.\n[Hab.] Embestida [Atrib.] Oscuridad"}
+{"i": 10, "es": "Un demonio astuto especializado en\ngolpear y huir.\n[Hab.] Curar [Atrib.] Oscuridad"}
+{"i": 11, "es": "Increíble habilidad con la lanza,\npero no tiene ni pizca de piedad.\n[Hab.] Curar [Atrib.] Oscuridad"}
+{"i": 12, "es": "Mago diminuto. Hábil con el fuego,\nle encanta usarlo para asar pescado.\n[Hab.] Bola de Fuego [Atrib.] Fuego"}
+{"i": 13, "es": "Mago bromista. Hábil con el agua,\nsalpica a los viajeros con su pistola.\n[Hab.] Láser de Agua [Atrib.] Agua"}
+{"i": 14, "es": "Mago egocéntrico. Hábil con el viento,\nsiempre se peina y se arregla el pelo.\n[Hab.] Viento Sónico [Atrib.] Viento"}
+{"i": 15, "es": "Criaturas enormes de fuerza descomunal.\nUn puñetazo destroza a casi cualquiera.\n[Hab.] Ataque Seguido [Atrib.] Ninguno"}
+{"i": 16, "es": "Sus puñetazos atraviesan el acero\ny te dejarán algo más que un chichón.\n[Hab.] Ataque Seguido [Atrib.] Tierra"}
+{"i": 17, "es": "Blanden enormes martillos y odian a los\nslimes, que son inmunes a los golpes.\n[Hab.] Ataque Seguido [Atrib.] Ninguno"}
+{"i": 18, "es": "Su peculiar estilo de golpear hace que\nnada se les escape.\n[Hab.] Ataque Seguido [Atrib.] Fuego"}
+{"i": 19, "es": "Vaga sin rumbo y a veces recuerda\nde pronto que debe atacar.\n[Hab.] Ataque Seguido [Atrib.] Tierra"}
+{"i": 20, "es": "El jefe de las hormigas. Sus fuertes\nmandíbulas muerden hasta la roca.\n[Hab.] Ataque Seguido [Atrib.] Tierra"}
+{"i": 21, "es": "Trabaja con fervor para la abeja reina.\nPica sin descanso a sus enemigos.\n[Hab.] Ataque Rápido [Atrib.] Viento"}
+{"i": 22, "es": "Una abeja reina que gobierna a los\navispones. Vuela con gracia por el cielo.\n[Hab.] Ataque Rápido [Atrib.] Viento"}
+{"i": 23, "es": "Corre veloz de aquí para allá y vence\na sus presas con rapidez y ferocidad.\n[Hab.] Ataque Seguido [Atrib.] Tierra"}
+{"i": 24, "es": "Descansa entre las ramas en una\nhamaca hecha de hilo de araña.\n[Hab.] Ataque Seguido [Atrib.] Tierra"}
+{"i": 25, "es": "Levanta y lanza a sus enemigos con\nlos cuernos. Quiere vencer a Hércules.\n[Hab.] Embestida [Atrib.] Viento"}
+{"i": 26, "es": "Afila sus cuernos cada día en un árbol.\nEstos cuernos especiales nunca se rompen.\n[Hab.] Embestida [Atrib.] Viento"}
+{"i": 27, "es": "Se esconde en la arena para cazar.\nGuarda un veneno potente en la cola.\n[Hab.] Ataque Seguido [Atrib.] Oscuridad"}
+{"i": 28, "es": "Atrapa a su presa con la pinza y\nla mata con su cola venenosa.\n[Hab.] Ataque Seguido [Atrib.] Oscuridad"}
+{"i": 29, "es": "Una bestia rara que camina a dos patas.\nUsa con maña las delanteras para comer.\n[Hab.] Placaje [Atrib.] Oscuridad"}
+{"i": 30, "es": "Puede correr a gran velocidad.\nSu rapidez no tiene rival.\n[Hab.] Placaje [Atrib.] Oscuridad"}
+{"i": 31, "es": "Lobo que vive en las montañas nevadas.\nDifícil de domar por su carácter salvaje.\n[Hab.] Placaje [Atrib.] Ninguno"}
+{"i": 32, "es": "Su pelaje deslumbrante llama la atención.\n¡Me sentiría como un príncipe al montarlo!\n[Hab.] Placaje [Atrib.] Ninguno"}
+{"i": 33, "es": "Se enfurece al ver el rojo. Esta bestia\nes lo bastante grande para montarla.\n[Hab.] Embestida [Atrib.] Ninguno"}
+{"i": 34, "es": "Amable y tranquilo, no ataca a la gente,\npero procura no enfadarlo.\n[Hab.] Cabezazo [Atrib.] Ninguno"}
+{"i": 35, "es": "Caza a sus presas desde lo alto y\npuede matar rápido desde el cielo.\n[Hab.] Embestida [Atrib.] Viento"}
+{"i": 36, "es": "Aunque es negro como la noche, su mala\nvista lo mantiene activo de día.\n[Hab.] Embestida [Atrib.] Viento"}
+{"i": 37, "es": "Una criatura encantadora.\nSiempre está comiendo algo.\n[Hab.] Ataque Seguido [Atrib.] Tierra"}
+{"i": 38, "es": "Su pelaje largo y espeso es una gozada.\nAcariciarlo te hará feliz.\n[Hab.] Ataque Seguido [Atrib.] Tierra"}
+{"i": 39, "es": "Dispara semillas por la boca y es\nmuy sensible al sonido.\n[Hab.] Curar [Atrib.] Tierra"}
+{"i": 40, "es": "Le brotan hojas imponentes que\nparecen la melena de un león.\n[Hab.] Curar [Atrib.] Fuego"}
+{"i": 41, "es": "Un monstruo de hermosas flores que\ncontienen un néctar muy dulce.\n[Hab.] Curar [Atrib.] Viento"}
+{"i": 42, "es": "Esta planta misteriosa tiene hojas\ntransparentes como cristales.\n[Hab.] Curar [Atrib.] Agua"}
+{"i": 43, "es": "Una seta gigante, alta como una persona.\nSuelta polvo tóxico si siente peligro.\n[Hab.] Polvo Tóxico [Atrib.] Tierra"}
+{"i": 44, "es": "Seta monstruosa que brilla fluorescente.\nBrillar es su forma de comunicarse.\n[Hab.] Polvo Tóxico [Atrib.] Tierra"}
+{"i": 45, "es": "Un monstruo planta flotante.\nLe gustan los lugares soleados.\n[Hab.] Viento Sónico [Atrib.] Viento"}
+{"i": 46, "es": "Más listo de lo que parece, entiende\nel lenguaje humano.\n[Hab.] Viento Sónico [Atrib.] Viento"}
+{"i": 47, "es": "Un pez misterioso que flota en el cielo.\nLanza un potente chorro de agua.\n[Hab.] Pistola de Agua [Atrib.] Agua"}
+{"i": 48, "es": "Vive en tierra o en el agua.\nPesa demasiado para pescarlo con caña.\n[Hab.] Pistola de Agua [Atrib.] Agua"}
+{"i": 49, "es": "Tiene un gran caparazón en la espalda.\nSe esconde en él si hay peligro.\n[Hab.] Embestida [Atrib.] Agua"}
+{"i": 50, "es": "Siempre genera calor, así que en\ninvierno sirve para calentar el hogar.\n[Hab.] Curar [Atrib.] Fuego"}
+{"i": 51, "es": "Puede moverse aunque su cuerpo esté\ncongelado. Odia los sitios calientes.\n[Hab.] Curar [Atrib.] Agua"}
+{"i": 52, "es": "Aparece de repente con el viento y\nde repente se vuelve a marchar.\n[Hab.] Curar [Atrib.] Viento"}
+{"i": 53, "es": "Este fantasma aparece de pronto por\ndetrás y causa un alboroto espectral.\n[Hab.] Absorber Vida [Atrib.] Oscuridad"}
+{"i": 54, "es": "Una cara oculta tras una máscara...\nNadie sabe cómo es...\n[Hab.] Absorber Vida [Atrib.] Oscuridad"}
+{"i": 55, "es": "Conocido como la Parca, visita a quienes\nestán cerca de la muerte.\n[Hab.] Absorber Vida [Atrib.] Oscuridad"}
+{"i": 56, "es": "Monstruo con forma de caja fuerte: atrae\na los exploradores y ataca de golpe.\n[Hab.] Embestida [Atrib.] Oscuridad"}
+{"i": 57, "es": "Un glotón que se come cualquier cosa.\nSi come algo bueno, le da indigestión.\n[Hab.] Embestida [Atrib.] Oscuridad"}
+{"i": 58, "es": "Un hada escurridiza que desaparece.\nEs muy buena jugando a la mancha.\n[Hab.] Viento Sónico [Atrib.] Viento"}
+{"i": 59, "es": "Un hada que provoca pesadillas de caer\npor las escaleras hasta el Hades.\n[Hab.] Viento Sónico [Atrib.] Viento"}
+{"i": 60, "es": "Un monstruo gelatinoso.\nSu cuerpo gelatinoso protege su núcleo.\n[Hab.] Placaje [Atrib.] Ninguno"}
+{"i": 61, "es": "Su color se oscurece para proteger el núcleo.\n¿Verá de verdad desde ahí dentro?...\n[Hab.] Placaje [Atrib.] Ninguno"}
+{"i": 62, "es": "Su rasgo especial es su pelaje mullido.\nVentilado, se mantiene fresco en verano.\n[Hab.] Placaje [Atrib.] Ninguno"}
+{"i": 63, "es": "Si intentas esquilarlo en invierno,\nte suplica con sus grandes ojos...\n[Hab.] Placaje [Atrib.] Ninguno"}
+{"i": 64, "es": "Sus manos actúan separadas del cuerpo,\nasí que agarra con facilidad lo lejano.\n[Hab.] Embestida [Atrib.] Ninguno"}
+{"i": 65, "es": "Canta muy fuerte de madrugada, así que\nlleva siglos usándose como despertador.\n[Hab.] Picoteo [Atrib.] Ninguno"}
+{"i": 66, "es": "Tiene garras afiladas y escamas duras.\nLas armas normales no le hacen nada.\n[Hab.] Aliento Ígneo [Atrib.] Luz"}
+{"i": 67, "es": "Su cuerpo redondo parece una\nmanzana, pero es demasiado grande...\n[Hab.] Embestida [Atrib.] Ninguno"}
+{"i": 68, "es": "Un brutal guerrero orco.\nActúa con violencia para su disfrute.\n[Hab.] Ataque Seguido [Atrib.] Agua"}
+{"i": 69, "es": "Un guerrero orgulloso e imponente.\nOdia el calor y vive en montañas nevadas.\n[Hab.] Ataque Seguido [Atrib.] Agua"}
+{"i": 70, "es": "Lanza dos hachas de mano, pero\nno tiene muy buena puntería.\n[Hab.] Tomahawk [Atrib.] Agua"}
+{"i": 71, "es": "Su chaqueta es carísima.\nDentro de la chaqueta hay muchas hachas.\n[Hab.] Tomahawk [Atrib.] Agua"}
+{"i": 72, "es": "Se cree el más fuerte.\nEn realidad es más débil que el Capitán.\n[Hab.] Ataque Seguido [Atrib.] Fuego"}
+{"i": 73, "es": "Un duro líder goblin.\nHábil usando dos cuchillos.\n[Hab.] Ataque Seguido [Atrib.] Fuego"}
+{"i": 74, "es": "Un pillo loco que lanza cuchillos\ny busca pelea.\n[Hab.] Lanzacuchillos [Atrib.] Fuego"}
+{"i": 75, "es": "Ataca si te pilla solo mirando.\nEs tan salvaje que da miedo.\n[Hab.] Lanzacuchillos [Atrib.] Fuego"}
+{"i": 77, "es": "De personalidad tranquila y relajada.\nSolo tiene una velocidad: lenta.\n[Hab.] Ataque Rápido [Atrib.] Tierra"}
+{"i": 93, "es": "Un pillo loco que lanza cuchillos\ny busca pelea.\n[Hab.] Lanzacuchillos [Atrib.] Fuego"}
